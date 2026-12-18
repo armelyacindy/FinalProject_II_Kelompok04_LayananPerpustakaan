@@ -39,10 +39,4 @@ Bagaimana mahasiswa dapat memastikan buku masih tersedia ketika transaksi di lok
 - [Protokol T28](pengujian/README.md), [kode model](pengujian/uji_model.py), [hasil lokal](bukti-evaluasi/log-model.txt) dan [pelacakan](bukti-evaluasi/pelacakan.csv)
 - [Daftar pustaka IEEE](referensi/README.md)
 
-## Akses penilaian
 
-Pemilik mengatur visibilitas **Private** di GitHub. Hanya pemilik dan kolaborator yang telah menerima undangan yang bisa mengakses repo pribadi ini. Bagikan tautan melalui Kalam setelah akun dosen dapat membuka README, diagram dan riwayat perubahan. Jangan membagikan kata sandi atau token akses.
-
-## Kontribusi
-
-Mulai dari [pembagian kerja](kontribusi/README.md), baca [cara menyunting melalui GitHub](CONTRIBUTING.md), lalu periksa [daftar persiapan pengumpulan](CHECKLIST.md). Identitas lengkap, transkrip sumber dan PDF bernomor induk disimpan di luar repositori privat ini. Gunakan identitas A1–A4 sesuai urutan sampul.
