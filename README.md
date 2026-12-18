@@ -1,29 +1,53 @@
-# Layanan Perpustakaan UMI
+# Final Project – Arsitektur Perangkat Lunak (2 KKA 512)
 
-**Final Project Arsitektur Perangkat Lunak**  
-Student Learning Platform · ADD 3.0 · Kelas C3 · Kelompok 04
+Kelompok 04 merancang arsitektur layanan perpustakaan Universitas Muslim Indonesia (UMI) dengan metode *Attribute-Driven Design* (ADD) 3.0. Proyek ini melanjutkan studi kasus Tugas Kelompok 1 dan UTS.
 
-## Laporan
-
-| Bab | Bagian |
+| Keterangan | Isi |
 | --- | --- |
-| **I** | [Pendahuluan](laporan/01-pendahuluan.md) |
-| **II** | [Driver arsitektur](laporan/02-driver.md) |
-| **III** | [Peta dan catatan iterasi ADD](laporan/03-iterasi-add.md) |
-| **IV** | [Desain arsitektur dan views](laporan/04-desain.md) |
-| **V** | [Evaluasi arsitektur](laporan/05-evaluasi.md) |
-| **VI** | [Penutup](laporan/06-penutup.md) |
+| Kelompok | Bagian II – Kelompok 04 |
+| Kelas | C3 |
+| Dosen pengampu | Mardiyyah Hasnawi, S.Kom., M.T. |
+| Subsistem | Student Learning Platform |
+| Layanan inti | Layanan perpustakaan meliputi pencarian katalog, peminjaman buku, perpanjangan masa pinjam, dan akses koleksi digital. |
+| Perwakilan kelompok | Besse Armelya Cindy Damayanti M. (13020240211) |
 
-## Lampiran
+## Anggota
 
-| Kode | Dokumen |
+| No. | Stambuk | Nama | Akun GitHub | Kode yang dikerjakan |
+| :---: | --- | --- | --- | --- |
+| 1 | 13020240211 | Besse Armelya Cindy Damayanti M. | [@armelyacindy](https://github.com/armelyacindy) | BAB I, BAB II |
+| 2 | 13020240265 | Wahyuningsih S. | [@wahyuningsihsupardi-max](https://github.com/wahyuningsihsupardi-max) |  |
+| 3 | 13020240294 | Annisa Meyti Friska Manurung | [@AnnisaMeytiFriska](https://github.com/AnnisaMeytiFriska) |  |
+| 4 | 13020240316 | Andi Tsabitha Hulwah | [@AndiTsabithaHulwah](https://github.com/AndiTsabithaHulwah) |  |
+
+## Peta berkas dan penanggung jawab
+
+Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status akhir setiap tugas dicatat di [Lampiran C](lampiran/C-pekerjaan.md) dengan pilihan **Selesai / Tunda / Gagal**.
+
+| Kode | Berkas | Penanggung jawab | Status |
+| --- | --- | --- | :---: |
+| BAB I | [laporan/01-pendahuluan.md](laporan/01-pendahuluan.md) | Besse Armelya Cindy Damayanti M. |  |
+| BAB II | [laporan/02-driver.md](laporan/02-driver.md) | Besse Armelya Cindy Damayanti M. |  |
+| BAB III | [laporan/03-iterasi-add.md](laporan/03-iterasi-add.md) |  |  |
+| BAB IV | [laporan/04-desain.md](laporan/04-desain.md) |  |  |
+| BAB V | [laporan/05-evaluasi.md](laporan/05-evaluasi.md) |  |  |
+| BAB VI | [laporan/06-penutup.md](laporan/06-penutup.md) |  |  |
+| Pustaka | [referensi/README.md](referensi/README.md) |  |  |
+| Lampiran A | [lampiran/A-adr.md](lampiran/A-adr.md) |  |  |
+| Lampiran B | [lampiran/B-wawancara.md](lampiran/B-wawancara.md) |  |  |
+| Lampiran C | [lampiran/C-pekerjaan.md](lampiran/C-pekerjaan.md) |  |  |
+| ADR | [adr/README.md](adr/README.md) |  |  |
+| Diagram | [diagram/README.md](diagram/README.md) |  |  |
+| Pengujian | [pengujian/README.md](pengujian/README.md) |  |  |
+| Bukti evaluasi | [bukti-evaluasi/README.md](bukti-evaluasi/README.md) |  |  |
+| Kontribusi | [kontribusi/README.md](kontribusi/README.md) |  |  |
+
+[Daftar isi laporan](laporan/README.md) · [Matriks tugas T01–T30](kontribusi/matriks.csv) · [Daftar periksa](CHECKLIST.md)
+
+## Laporan PDF terakhir
+
+| Keterangan | Isi |
 | --- | --- |
-| A | [Catatan keputusan arsitektur](lampiran/A-adr.md) |
-| B | [Bukti studi kasus](lampiran/B-wawancara.md) |
-| C | [Pembagian tugas dan bukti kontribusi](lampiran/C-pekerjaan.md) |
-
-## Berkas proyek
-
-[Diagram](diagram/README.md) · [ADR](adr/README.md) · [Pengujian](pengujian/README.md) · [Bukti evaluasi](bukti-evaluasi/README.md) · [Daftar pustaka](referensi/README.md)
-
-[Tim](kontribusi/README.md) · [Daftar periksa](CHECKLIST.md)
+| Nama berkas | `FinalProject_C3_04_LayananPerpustakaan.pdf` |
+| Tanggal pembaruan |  |
+| Tautan PDF |  |
