@@ -6,7 +6,7 @@ Kelompok 04 merancang arsitektur layanan perpustakaan Universitas Muslim Indones
 | --- | --- |
 | Kelompok | Bagian II – Kelompok 04 |
 | Kelas | C3 |
-| Dosen pengampu | Mardiyyah Hasnawi, S.Kom., M.T. |
+| Dosen pengampu | Mardiyyah Hasnawi, S.Kom., M.T.,MTA. |
 | Subsistem | Student Learning Platform |
 | Layanan inti | Layanan perpustakaan meliputi pencarian katalog, peminjaman buku, perpanjangan masa pinjam, dan akses koleksi digital. |
 | Perwakilan kelompok | Besse Armelya Cindy Damayanti M. (13020240211) |
