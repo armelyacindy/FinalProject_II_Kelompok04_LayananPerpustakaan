@@ -1,4 +1,5 @@
 # BAB I – PENDAHULUAN
+**Penanggung Jawab:** Besse Armelya Cindy Damayanti M.
 
 ## 1.1 Latar Belakang dan Masalah Utama
 
