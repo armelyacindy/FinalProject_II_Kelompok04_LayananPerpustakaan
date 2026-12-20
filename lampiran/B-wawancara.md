@@ -136,13 +136,21 @@ Temuan responden R3 menjadi bukti utama dalam penetapan masalah yang diangkat pa
 | Lokasi | Perpustakaan PUBA UMI |
 | Metode | Wawancara langsung |
 
-**Tabel B.5 Hasil Wawancara Responden R4**
+## B.5 Dokumentasi Sumber Wawancara
 
-| No. | Pertanyaan | Ringkasan Jawaban |
-|---|---|---|
-| 1 | Bagaimana pengalaman menggunakan perpustakaan? | Pengalaman menggunakan perpustakaan tergolong cukup baik karena tersedia beragam buku dan sumber informasi yang membantu kegiatan pembelajaran serta penyelesaian tugas perkuliahan. |
-| 2 | Apa kendala yang dialami selama menggunakan layanan perpustakaan? | Responden terkadang mengalami kesulitan mencari buku tertentu. Informasi ketersediaan koleksi belum selalu jelas sehingga mahasiswa sulit memastikan keberadaan buku sebelum mengunjungi perpustakaan. |
-| 3 | Fitur apa yang paling dibutuhkan? | Responden mengusulkan fitur pencarian berdasarkan judul serta notifikasi atau pengingat menjelang batas waktu pengembalian buku. |
+Dokumentasi wawancara yang digunakan sebagai bukti pendukung studi kasus dapat diakses melalui tautan berikut.
+
+**Tabel B.9 Daftar Dokumen Bukti Wawancara**
+
+| No. | Dokumen | Responden | Tanggal | Berkas |
+|---|---|---|---|---|
+| 1 | Wawancara Staf Perpustakaan PUBA UMI | R1 | 26 Oktober 2026 | [Lihat PDF](HASIL%20WAWANCARA%20Apl%20R1.pdf) |
+| 2 | Wawancara Staf Perpustakaan FIKOM UMI | R2 | 30 Oktober 2026 | [Lihat PDF](Wawancara%20R2%20FIKOM.pdf) |
+| 3 | Wawancara Mahasiswa Pengguna Perpustakaan PUBA UMI | R3, R4, R5 | 26 Oktober 2026 | [Lihat PDF](Hasil%20Wawancara%20Mahasiswa%20R3,R4,R5.pdf) |
+
+Identitas responden disamarkan menggunakan kode R1–R5 untuk menjaga kerahasiaan informasi pribadi.
+
+---
 
 **Kesimpulan R4**
 
