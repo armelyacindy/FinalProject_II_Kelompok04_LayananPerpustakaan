@@ -164,6 +164,7 @@ Pemetaan *Power/Interest* dilakukan untuk mengelompokkan stakeholder berdasarkan
 | **Pengaruh Tinggi (High Power)** | **Keep Satisfied**<br>Belum terdapat stakeholder pada kategori ini. | **Manage Closely**<br>1. Pengelola Perpustakaan UMI<br>2. Tim Pengembang Sistem dan Tim TI UMI |
 | **Pengaruh Rendah (Low Power)** | **Monitor**<br>Belum terdapat stakeholder pada kategori ini. | **Keep Informed**<br>1. Staf Perpustakaan PUBA UMI<br>2. Staf Perpustakaan FIKOM UMI<br>3. Mahasiswa dan Dosen<br>4. Penyedia Koleksi Digital |
 
+![Power Interest Matrix](../diagram/png/01-pemangku-kepentingan.png)
 **Gambar 1.1 Peta Power/Interest Stakeholder Layanan Perpustakaan UMI**
 
 *ID Driver terkait: QA-01, QA-02, dan QA-03.*
