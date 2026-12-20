@@ -34,7 +34,7 @@ Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status a
 | BAB VI | [laporan/06-penutup.md](laporan/06-penutup.md) |  |  |
 | Pustaka | [referensi/README.md](referensi/README.md) |  |  |
 | Lampiran A | [lampiran/A-adr.md](lampiran/A-adr.md) | Andi Tsabitha Hulwah |  |
-| Lampiran B | [lampiran/B-wawancara.md](lampiran/B-wawancara.md) | Andi Tsabitha Hulwah|  |
+| Lampiran B | [lampiran/B-wawancara.md](lampiran/B-wawancara.md) | Besse Armelya Cindy Damayanti M.|  |
 | Lampiran C | [lampiran/C-pekerjaan.md](lampiran/C-pekerjaan.md) | Andi Tsabitha Hulwah|  |
 | ADR | [adr/README.md](adr/README.md) | Annisa Meyti Friska Manurung |  |
 | Diagram | [diagram/README.md](diagram/README.md) |  |  |
