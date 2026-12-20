@@ -28,7 +28,7 @@ Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status a
 | --- | --- | --- | :---: |
 | BAB I | [laporan/01-pendahuluan.md](laporan/01-pendahuluan.md) | Besse Armelya Cindy Damayanti M. |  |
 | BAB II | [laporan/02-driver.md](laporan/02-driver.md) | Besse Armelya Cindy Damayanti M. |  |
-| BAB III | [laporan/03-iterasi-add.md](laporan/03-iterasi-add.md) |  |  |
+| BAB III | [laporan/03-iterasi-add.md](laporan/03-iterasi-add.md) | Annisa Meyti Friska Manurung |  |
 | BAB IV | [laporan/04-desain.md](laporan/04-desain.md) |  |  |
 | BAB V | [laporan/05-evaluasi.md](laporan/05-evaluasi.md) |  |  |
 | BAB VI | [laporan/06-penutup.md](laporan/06-penutup.md) |  |  |
@@ -36,10 +36,10 @@ Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status a
 | Lampiran A | [lampiran/A-adr.md](lampiran/A-adr.md) |  |  |
 | Lampiran B | [lampiran/B-wawancara.md](lampiran/B-wawancara.md) |  |  |
 | Lampiran C | [lampiran/C-pekerjaan.md](lampiran/C-pekerjaan.md) |  |  |
-| ADR | [adr/README.md](adr/README.md) |  |  |
+| ADR | [adr/README.md](adr/README.md) | Annisa Meyti Friska Manurung |  |
 | Diagram | [diagram/README.md](diagram/README.md) |  |  |
 | Pengujian | [pengujian/README.md](pengujian/README.md) |  |  |
-| Bukti evaluasi | [bukti-evaluasi/README.md](bukti-evaluasi/README.md) |  |  |
+| Bukti evaluasi | [bukti-evaluasi/README.md](bukti-evaluasi/README.md) | Annisa Meyti Friska Manurung |  |
 | Kontribusi | [kontribusi/README.md](kontribusi/README.md) |  |  |
 
 [Daftar isi laporan](laporan/README.md) · [Matriks tugas T01–T30](kontribusi/matriks.csv) · [Daftar periksa](CHECKLIST.md)
