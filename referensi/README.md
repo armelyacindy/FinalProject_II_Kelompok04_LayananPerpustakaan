@@ -12,6 +12,5 @@
 
 ---
 
-[Daftar Isi](../laporan/README.md) · [Beranda](../README.md)
 
 [Daftar isi](../laporan/README.md) · [Beranda](../README.md)
