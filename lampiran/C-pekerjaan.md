@@ -8,12 +8,12 @@
 
 | ID | Item pekerjaan | PIC | Status | Bukti atau keluaran | Alasan dan tindak lanjut | Target baru |
 | --- | --- | --- | --- | --- | --- | --- |
-| T01 | Konteks dan pemangku kepentingan |  |  |  |  |  |
-| T02 | Bukti observasi atau wawancara |  |  |  |  |  |
-| T03 | Kebutuhan fungsional |  |  |  |  |  |
-| T04 | Skenario atribut kualitas |  |  |  |  |  |
-| T05 | Pohon utilitas dan prioritas |  |  |  |  |  |
-| T06 | Kendala, concern dan driver |  |  |  |  |  |
+| T01 | Konteks dan pemangku kepentingan | A1 | Selesai | [BAB I – Pendahuluan](../laporan/01-pendahuluan.md) dan [Diagram Power/Interest](../diagram/png/01-pemangku-kepentingan.png) | - | - |
+| T02 | Bukti observasi atau wawancara | A1 | Selesai | [Lampiran B – Hasil Wawancara Responden R1–R5](B-wawancara.md) | - | - |
+| T03 | Kebutuhan fungsional utama | A1 | Selesai | [BAB II – Subbab 2.1](../laporan/02-driver.md) | - | - |
+| T04 | Skenario atribut kualitas | A1 | Selesai | [BAB II – Subbab 2.2](../laporan/02-driver.md) | - | - |
+| T05 | Utility Tree dan prioritas | A1 | Selesai | [BAB II – Subbab 2.2](../laporan/02-driver.md) dan [Diagram Utility Tree](../diagram/png/02-utility-tree.png) | - | - |
+| T06 | Kendala, concern dan driver arsitektur | A1 | Selesai | [BAB II – Subbab 2.3, 2.4 dan 2.5](../laporan/02-driver.md) | - | - |
 | T07 | Iterasi ADD 1 |  |  |  |  |  |
 | T08 | Iterasi ADD 2 |  |  |  |  |  |
 | T09 | Iterasi ADD 3 |  |  |  |  |  |
