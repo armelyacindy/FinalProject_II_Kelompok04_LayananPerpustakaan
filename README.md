@@ -16,7 +16,7 @@ Kelompok 04 merancang arsitektur layanan perpustakaan Universitas Muslim Indones
 | No. | Stambuk | Nama | Akun GitHub | Kode yang dikerjakan |
 | :---: | --- | --- | --- | --- |
 | 1 | 13020240211 | Besse Armelya Cindy Damayanti M. | [@armelyacindy](https://github.com/armelyacindy) | BAB I, BAB II, Lampiran B |
-| 2 | 13020240265 | Wahyuningsih S. | [@wahyuningsihsupardi-max](https://github.com/wahyuningsihsupardi-max) | BAB V, BAB VI,Lampiran A  |
+| 2 | 13020240265 | Wahyuningsih S. | [@wahyuningsihsupardi-max](https://github.com/wahyuningsihsupardi-max) | BAB V, BAB VI,Lampiran A, ADR |
 | 3 | 13020240294 | Annisa Meyti Friska Manurung | [@AnnisaMeytiFriska](https://github.com/AnnisaMeytiFriska) | BAB III, ADR, Bukti Evaluasi |
 | 4 | 13020240316 | Andi Tsabitha Hulwah | [@AndiTsabithaHulwah](https://github.com/AndiTsabithaHulwah) | BAB IV, Lampiran C |
 
@@ -36,7 +36,7 @@ Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status a
 | Lampiran A | [lampiran/A-adr.md](lampiran/A-adr.md) | Wahyuningsih S.  |  |
 | Lampiran B | [lampiran/B-wawancara.md](lampiran/B-wawancara.md) | Besse Armelya Cindy Damayanti M.| Selesai |
 | Lampiran C | [lampiran/C-pekerjaan.md](lampiran/C-pekerjaan.md) | Andi Tsabitha Hulwah|  |
-| ADR | [adr/README.md](adr/README.md) | Annisa Meyti Friska Manurung |  |
+| ADR | [adr/README.md](adr/README.md) | Wahyuningsih S. |  |
 | Diagram | [diagram/README.md](diagram/README.md) | |  |
 | Pengujian | [pengujian/README.md](pengujian/README.md) |  |  |
 | Bukti evaluasi | [bukti-evaluasi/README.md](bukti-evaluasi/README.md) | Annisa Meyti Friska Manurung |  |
