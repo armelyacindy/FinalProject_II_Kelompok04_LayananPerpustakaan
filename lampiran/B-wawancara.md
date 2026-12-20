@@ -43,6 +43,7 @@ Bagian ini menyajikan ringkasan pertanyaan dan jawaban berdasarkan dokumentasi w
 | Tanggal | 26 Oktober 2026 |
 | Lokasi | Perpustakaan Utsman bin Affan UMI |
 | Metode | Wawancara langsung |
+| Dokumentasi | [Lihat PDF Wawancara R1](HASIL%20WAWANCARA%20Apl%20R1.pdf) |
 
 **Tabel B.2 Hasil Wawancara Responden R1**
 
@@ -50,16 +51,18 @@ Bagian ini menyajikan ringkasan pertanyaan dan jawaban berdasarkan dokumentasi w
 |---|---|---|
 | 1 | Bagaimana proses pencarian katalog, peminjaman, dan perpanjangan buku yang berlaku saat ini? | Mahasiswa mencari buku melalui komputer yang tersedia di perpustakaan. Setelah menemukan buku, mahasiswa membawanya ke bagian pelayanan peminjaman untuk diproses dan diberikan stempel. Perpanjangan dapat dilakukan melalui akun MyLibrary maksimal satu kali. |
 | 2 | Apakah pencarian katalog, peminjaman, dan perpanjangan buku sudah dapat dilakukan secara online? | Pencarian katalog menggunakan OPAC (*Online Public Access Catalog*). Peminjaman buku fisik masih melibatkan petugas, sedangkan perpanjangan dapat dilakukan melalui MyLibrary. |
-| 3 | Apakah perpustakaan menyediakan e-book atau jurnal digital? | Perpustakaan menyediakan koleksi digital melalui Moco PUBA UMI serta akses terhadap jurnal ilmiah melalui layanan elektronik pada situs resmi perpustakaan. |
+| 3 | Apakah perpustakaan menyediakan e-book atau jurnal digital? Bagaimana cara mahasiswa mengaksesnya? | Perpustakaan menyediakan koleksi digital melalui Moco PUBA UMI yang memungkinkan mahasiswa menjelajahi, meminjam, dan membaca buku elektronik secara daring maupun luring. Jurnal ilmiah dapat diakses melalui layanan elektronik pada situs resmi perpustakaan. |
 | 4 | Apa kendala yang paling sering terjadi dalam pelayanan perpustakaan? | Kendala yang sering terjadi berkaitan dengan gangguan server dan jaringan sehingga dapat menghambat pelayanan digital. |
-| 5 | Apa saja keterbatasan dari segi teknologi dan operasional? | Terdapat kendala pada server, jaringan, dan pencetakan dokumen. Peminjaman dibatasi maksimal lima buku dengan masa peminjaman satu minggu serta denda keterlambatan sebesar Rp1.000 per hari. |
-| 6 | Siapa saja pihak yang bertanggung jawab terhadap pengelolaan sistem digital? | Pengelolaan teknologi informasi melibatkan tim TI yang bertanggung jawab terhadap sistem pendukung pelayanan perpustakaan. |
+| 5 | Apa saja keterbatasan dari segi teknologi, biaya, dan operasional? | Terdapat kendala pada server, jaringan, dan pencetakan dokumen. Peminjaman dibatasi maksimal lima buku per mahasiswa dengan masa peminjaman satu minggu serta denda keterlambatan sebesar Rp1.000 per hari. |
+| 6 | Siapa saja pihak yang bertanggung jawab terhadap pengelolaan perpustakaan dan sistem digitalnya? | Pengelolaan teknologi informasi melibatkan tim TI yang bertanggung jawab terhadap sistem pendukung pelayanan perpustakaan. |
 | 7 | Apa yang paling diprioritaskan dalam layanan digital? | Kemudahan penggunaan (*Usability*) menjadi salah satu prioritas agar sistem mudah dipahami oleh mahasiswa maupun petugas. |
 | 8 | Fitur atau perbaikan apa yang paling dibutuhkan? | Peningkatan kestabilan server dan jaringan serta penyederhanaan proses pencarian katalog, peminjaman, dan perpanjangan buku. |
 
 **Kesimpulan R1**
 
-Hasil wawancara menunjukkan bahwa kestabilan infrastruktur dan kemudahan penggunaan menjadi kebutuhan penting dalam pelayanan perpustakaan. Temuan ini mendukung penetapan atribut kualitas *Availability* (QA-01) dan *Usability* (QA-03).
+Hasil wawancara menunjukkan bahwa kestabilan infrastruktur dan kemudahan penggunaan menjadi kebutuhan penting dalam pelayanan perpustakaan. Gangguan server dan jaringan dapat menghambat proses pelayanan, sedangkan sistem yang sulit digunakan dapat memengaruhi kelancaran aktivitas mahasiswa maupun petugas.
+
+Temuan ini mendukung penetapan atribut kualitas *Availability* (QA-01) dan *Usability* (QA-03).
 
 ---
 
@@ -74,23 +77,26 @@ Hasil wawancara menunjukkan bahwa kestabilan infrastruktur dan kemudahan penggun
 | Tanggal | 30 Oktober 2026 |
 | Lokasi | Perpustakaan Fakultas Ilmu Komputer UMI |
 | Metode | Wawancara langsung |
+| Dokumentasi | [Lihat PDF Wawancara R2](Wawancara%20R2%20FIKOM.pdf) |
 
 **Tabel B.3 Hasil Wawancara Responden R2**
 
 | No. | Pertanyaan | Ringkasan Jawaban |
 |---|---|---|
 | 1 | Bagaimana proses pencarian katalog, peminjaman, dan perpanjangan buku yang berlaku saat ini? | Katalog perpustakaan fakultas belum lengkap karena pendataan koleksi masih berlangsung. Mahasiswa yang membutuhkan koleksi lebih luas diarahkan ke perpustakaan pusat. |
-| 2 | Apakah pelayanan perpustakaan sudah dapat dilakukan secara online? | Perpustakaan FIKOM belum menyediakan layanan daring tersendiri untuk pencarian katalog, peminjaman, dan perpanjangan buku. Mahasiswa diarahkan menggunakan layanan perpustakaan pusat. |
+| 2 | Apakah pencarian katalog, peminjaman, dan perpanjangan buku sudah dapat dilakukan secara online? | Perpustakaan FIKOM belum menyediakan layanan daring tersendiri untuk pencarian katalog, peminjaman, dan perpanjangan buku. Mahasiswa diarahkan menggunakan layanan perpustakaan pusat. |
 | 3 | Apakah perpustakaan menyediakan e-book atau jurnal digital? | Informasi koleksi digital dapat ditelusuri melalui OPAC. Terdapat buku daring dan skripsi yang dapat diakses secara online sesuai dengan ketersediaan dan ketentuan akses. |
 | 4 | Apa kendala yang paling sering terjadi dalam pelayanan perpustakaan? | Terdapat perbedaan ketersediaan antara koleksi fisik dan digital. Akses koleksi digital juga terkadang mengalami gangguan jaringan atau server. |
-| 5 | Apa saja keterbatasan fasilitas dan operasional perpustakaan? | Fasilitas pendukung masih terbatas. Koleksi buku fisik hanya dapat dibaca di lingkungan fakultas dan belum tersedia layanan peminjaman untuk dibawa pulang. |
-| 6 | Siapa yang bertanggung jawab terhadap pengelolaan perpustakaan? | Pengelolaan melibatkan petugas perpustakaan fakultas serta koordinasi dengan pihak perpustakaan pusat untuk layanan yang berkaitan. |
+| 5 | Apa saja keterbatasan fasilitas dan operasional perpustakaan? | Fasilitas pendukung masih terbatas. Koleksi buku fisik hanya dapat dibaca di lingkungan fakultas dan belum tersedia layanan peminjaman untuk dibawa pulang. Ketentuan denda keterlambatan juga belum diterapkan. |
+| 6 | Siapa yang bertanggung jawab terhadap pengelolaan perpustakaan dan sistem digitalnya? | Pengelolaan melibatkan petugas perpustakaan fakultas serta koordinasi dengan pihak perpustakaan pusat untuk layanan yang berkaitan. |
 | 7 | Apa yang paling diprioritaskan dalam layanan digital? | Ketersediaan layanan (*Availability*) menjadi prioritas agar proses pelayanan dapat berlangsung ketika dibutuhkan. |
 | 8 | Fitur atau perbaikan apa yang paling dibutuhkan? | Diperlukan katalog yang lengkap, tertata, serta fitur pencarian yang mudah digunakan. Pemanfaatan kecerdasan buatan juga disebut sebagai salah satu kemungkinan pengembangan. |
 
 **Kesimpulan R2**
 
 Hasil wawancara menunjukkan adanya kebutuhan terhadap ketersediaan layanan, kelengkapan informasi katalog, dan kejelasan aturan penggunaan koleksi pada setiap unit perpustakaan.
+
+Perbedaan layanan antara perpustakaan pusat dan perpustakaan fakultas perlu dipertimbangkan dalam perancangan arsitektur agar informasi yang ditampilkan sesuai dengan kondisi dan kebijakan masing-masing unit.
 
 Temuan ini mendukung penetapan atribut kualitas *Availability* (QA-01), *Functional Correctness* (QA-02), dan *Usability* (QA-03).
 
@@ -107,18 +113,21 @@ Temuan ini mendukung penetapan atribut kualitas *Availability* (QA-01), *Functio
 | Tanggal | 26 Oktober 2026 |
 | Lokasi | Perpustakaan PUBA UMI |
 | Metode | Wawancara langsung |
+| Dokumentasi | [Lihat PDF Wawancara R3–R5](Hasil%20Wawancara%20Mahasiswa%20R3,R4,R5.pdf) |
 
 **Tabel B.4 Hasil Wawancara Responden R3**
 
 | No. | Pertanyaan | Ringkasan Jawaban |
 |---|---|---|
-| 1 | Bagaimana pengalaman menggunakan perpustakaan? | Perpustakaan cukup membantu mahasiswa dalam memperoleh buku dan referensi perkuliahan. Namun, mahasiswa terkadang mengalami kesulitan menemukan buku yang sesuai dengan kebutuhan. |
+| 1 | Bagaimana pengalaman menggunakan perpustakaan? | Perpustakaan cukup membantu mahasiswa dalam memperoleh buku dan referensi perkuliahan. Namun, mahasiswa terkadang mengalami kesulitan menemukan buku yang sesuai dengan kebutuhan atau topik yang sedang dicari. |
 | 2 | Apa kendala yang dialami selama menggunakan layanan perpustakaan? | Informasi mengenai lokasi rak, posisi buku, dan status peminjaman belum cukup jelas. Responden pernah menemukan buku yang tercantum dalam sistem pencarian, tetapi buku tersebut ternyata tidak tersedia ketika hendak dipinjam sehingga pencarian harus dilanjutkan secara manual. |
-| 3 | Fitur apa yang paling dibutuhkan? | Responden mengharapkan fitur pencarian daring yang menampilkan status ketersediaan buku, informasi peminjaman, serta nomor atau posisi rak secara lebih rinci. |
+| 3 | Fitur apa yang paling dibutuhkan? | Responden mengharapkan fitur pencarian daring yang menampilkan status ketersediaan buku, informasi peminjaman, serta nomor atau posisi rak secara lebih rinci agar mahasiswa tidak perlu mencari buku satu per satu. |
 
 **Kesimpulan R3**
 
 Hasil wawancara menunjukkan adanya ketidaksesuaian informasi katalog dengan kondisi ketersediaan buku serta kurangnya informasi mengenai lokasi rak.
+
+Permasalahan tersebut menyebabkan mahasiswa membutuhkan waktu lebih lama dalam memperoleh buku yang diperlukan.
 
 Temuan responden R3 menjadi bukti utama dalam penetapan masalah yang diangkat pada BAB I dan mendukung prioritas atribut kualitas *Functional Correctness* (QA-02) serta *Usability* (QA-03).
 
@@ -135,22 +144,15 @@ Temuan responden R3 menjadi bukti utama dalam penetapan masalah yang diangkat pa
 | Tanggal | 26 Oktober 2026 |
 | Lokasi | Perpustakaan PUBA UMI |
 | Metode | Wawancara langsung |
+| Dokumentasi | [Lihat PDF Wawancara R3–R5](Hasil%20Wawancara%20Mahasiswa%20R3,R4,R5.pdf) |
 
-## B.5 Dokumentasi Sumber Wawancara
+**Tabel B.5 Hasil Wawancara Responden R4**
 
-Dokumentasi wawancara yang digunakan sebagai bukti pendukung studi kasus dapat diakses melalui tautan berikut.
-
-**Tabel B.9 Daftar Dokumen Bukti Wawancara**
-
-| No. | Dokumen | Responden | Tanggal | Berkas |
-|---|---|---|---|---|
-| 1 | Wawancara Staf Perpustakaan PUBA UMI | R1 | 26 Oktober 2026 | [Lihat PDF](HASIL%20WAWANCARA%20Apl%20R1.pdf) |
-| 2 | Wawancara Staf Perpustakaan FIKOM UMI | R2 | 30 Oktober 2026 | [Lihat PDF](Wawancara%20R2%20FIKOM.pdf) |
-| 3 | Wawancara Mahasiswa Pengguna Perpustakaan PUBA UMI | R3, R4, R5 | 26 Oktober 2026 | [Lihat PDF](Hasil%20Wawancara%20Mahasiswa%20R3,R4,R5.pdf) |
-
-Identitas responden disamarkan menggunakan kode R1–R5 untuk menjaga kerahasiaan informasi pribadi.
-
----
+| No. | Pertanyaan | Ringkasan Jawaban |
+|---|---|---|
+| 1 | Bagaimana pengalaman menggunakan perpustakaan? | Pengalaman menggunakan perpustakaan tergolong cukup baik karena tersedia beragam buku dan sumber informasi yang membantu kegiatan pembelajaran, pencarian referensi, serta penyelesaian tugas perkuliahan. |
+| 2 | Apa kendala yang dialami selama menggunakan layanan perpustakaan? | Responden terkadang mengalami kesulitan mencari buku tertentu. Informasi ketersediaan koleksi belum selalu jelas sehingga mahasiswa sulit memastikan keberadaan buku sebelum mengunjungi perpustakaan. |
+| 3 | Fitur apa yang paling dibutuhkan? | Responden mengusulkan fitur pencarian berdasarkan judul serta notifikasi atau pengingat menjelang batas waktu pengembalian buku agar mahasiswa dapat menghindari keterlambatan. |
 
 **Kesimpulan R4**
 
@@ -171,18 +173,19 @@ Temuan ini mendukung penetapan atribut kualitas *Functional Correctness* (QA-02)
 | Tanggal | 26 Oktober 2026 |
 | Lokasi | Perpustakaan PUBA UMI |
 | Metode | Wawancara langsung |
+| Dokumentasi | [Lihat PDF Wawancara R3–R5](Hasil%20Wawancara%20Mahasiswa%20R3,R4,R5.pdf) |
 
 **Tabel B.6 Hasil Wawancara Responden R5**
 
 | No. | Pertanyaan | Ringkasan Jawaban |
 |---|---|---|
 | 1 | Bagaimana pengalaman menggunakan perpustakaan? | Perpustakaan dinilai cukup nyaman karena memiliki ruang baca yang luas dan kondusif untuk belajar, mengerjakan tugas, serta berdiskusi. Fasilitas loker dan penitipan barang juga membantu mahasiswa. |
-| 2 | Apa kendala yang dialami selama menggunakan layanan perpustakaan? | Kendala berkaitan dengan akses masuk melalui gerbang otomatis menggunakan Kartu Tanda Mahasiswa (KTM). Ketika mahasiswa lupa membawa KTM atau kartu belum terdaftar, mahasiswa perlu mengisi formulir kunjungan melalui situs web. |
+| 2 | Apa kendala yang dialami selama menggunakan layanan perpustakaan? | Kendala berkaitan dengan akses masuk melalui gerbang otomatis menggunakan Kartu Tanda Mahasiswa (KTM). Ketika mahasiswa lupa membawa KTM atau kartu belum terdaftar, mahasiswa perlu mengisi formulir kunjungan melalui situs web sebagai prosedur alternatif. |
 | 3 | Fitur apa yang paling dibutuhkan? | Responden masih mengalami kebingungan ketika menggunakan katalog digital. Responden mengharapkan fitur pencarian yang lebih sederhana serta dilengkapi informasi ketersediaan buku dan lokasi rak. |
 
 **Kesimpulan R5**
 
-Hasil wawancara menunjukkan perlunya peningkatan kemudahan penggunaan katalog digital dan penyajian informasi koleksi yang lebih jelas.
+Hasil wawancara menunjukkan perlunya peningkatan kemudahan penggunaan katalog digital dan penyajian informasi koleksi yang lebih jelas agar mahasiswa dapat menemukan buku tanpa harus memeriksa setiap rak secara manual.
 
 Temuan ini mendukung penetapan atribut kualitas *Usability* (QA-03). Permasalahan akses gerbang otomatis menggunakan KTM dicatat sebagai temuan tambahan yang berada di luar ruang lingkup rancangan.
 
@@ -198,11 +201,13 @@ Berdasarkan hasil wawancara terhadap lima responden, dilakukan analisis terhadap
 |---|---|---|---|---|
 | R1 | Kestabilan sistem dan kemudahan pelayanan | Gangguan server dan jaringan menghambat pelayanan. Sistem perlu lebih mudah digunakan. | Diperlukan mekanisme pemantauan, pemulihan gangguan, dan antarmuka yang sederhana. | QA-01, QA-03 |
 | R2 | Ketersediaan layanan dan kelengkapan katalog | Pendataan koleksi belum lengkap, akses digital terkadang terganggu, dan aturan penggunaan koleksi berbeda antarunit. | Diperlukan pengelolaan informasi koleksi berdasarkan lokasi, jenis akses, dan ketersediaan layanan. | QA-01, QA-02, QA-03 |
-| R3 | Ketepatan informasi koleksi | Informasi katalog belum selalu sesuai dengan ketersediaan buku yang sebenarnya. | Diperlukan mekanisme sinkronisasi status buku berdasarkan transaksi dan informasi lokasi rak. | QA-02, QA-03 |
+| R3 | Ketepatan informasi koleksi | Informasi katalog belum selalu sesuai dengan ketersediaan buku yang sebenarnya. | Diperlukan mekanisme sinkronisasi status buku berdasarkan transaksi dan penyediaan informasi lokasi rak. | QA-02, QA-03 |
 | R4 | Pencarian dan informasi peminjaman | Ketersediaan buku sulit dipastikan dan pengguna membutuhkan pencarian berdasarkan judul. | Diperlukan pencarian yang informatif serta pembaruan status koleksi. | QA-02, QA-03 |
 | R5 | Kemudahan penggunaan katalog | Pengguna mengalami kebingungan dalam menggunakan katalog digital. | Diperlukan penyederhanaan antarmuka dan penyajian status serta lokasi buku secara jelas. | QA-03 |
 
 *Sumber: Hasil analisis kelompok berdasarkan wawancara responden R1–R5 [3].*
+
+Hasil analisis tersebut digunakan sebagai dasar dalam menentukan kebutuhan fungsional utama, skenario atribut kualitas, kendala, dan perhatian arsitektural pada perancangan sistem layanan perpustakaan UMI.
 
 ---
 
@@ -230,17 +235,19 @@ Target pengukuran setiap atribut kualitas dikembangkan berdasarkan dokumen UTS [
 
 ## B.5 Dokumentasi Sumber Wawancara
 
-Dokumentasi wawancara yang digunakan sebagai dasar analisis studi kasus terdiri atas tiga dokumen sumber.
+Dokumentasi wawancara yang digunakan sebagai bukti pendukung studi kasus dan dasar perancangan arsitektur perangkat lunak layanan perpustakaan Universitas Muslim Indonesia dapat diakses melalui tautan berikut.
 
-**Tabel B.9 Daftar Dokumen Sumber Wawancara**
+**Tabel B.9 Daftar Dokumen Bukti Wawancara**
 
-| No. | Dokumen | Responden | Jenis Bukti |
-|---|---|---|---|
-| 1 | Hasil Wawancara Staf Perpustakaan Universitas Muslim Indonesia | R1 | Dokumentasi pertanyaan dan jawaban wawancara |
-| 2 | Hasil Wawancara Staf Perpustakaan Fakultas Ilmu Komputer Universitas Muslim Indonesia | R2 | Dokumentasi pertanyaan dan jawaban wawancara |
-| 3 | Hasil Wawancara Mahasiswa Pengguna Layanan Perpustakaan PUBA UMI | R3, R4, R5 | Dokumentasi pertanyaan dan jawaban wawancara |
+| No. | Dokumen | Responden | Tanggal | Berkas |
+|---|---|---|---|---|
+| 1 | Wawancara Staf Perpustakaan PUBA UMI | R1 | 26 Oktober 2026 | [Lihat PDF](HASIL%20WAWANCARA%20Apl%20R1.pdf) |
+| 2 | Wawancara Staf Perpustakaan FIKOM UMI | R2 | 30 Oktober 2026 | [Lihat PDF](Wawancara%20R2%20FIKOM.pdf) |
+| 3 | Wawancara Mahasiswa Pengguna Perpustakaan PUBA UMI | R3, R4, R5 | 26 Oktober 2026 | [Lihat PDF](Hasil%20Wawancara%20Mahasiswa%20R3,R4,R5.pdf) |
 
-Dokumentasi wawancara disajikan menggunakan kode responden untuk menjaga kerahasiaan identitas narasumber.
+Dokumentasi wawancara tersebut memuat pertanyaan, jawaban, serta kesimpulan hasil wawancara yang digunakan dalam proses identifikasi kebutuhan dan penentuan prioritas atribut kualitas.
+
+Identitas responden disamarkan menggunakan kode R1–R5 untuk menjaga kerahasiaan informasi pribadi.
 
 ---
 
@@ -248,11 +255,19 @@ Dokumentasi wawancara disajikan menggunakan kode responden untuk menjaga kerahas
 
 Berdasarkan hasil wawancara dengan dua staf perpustakaan dan tiga mahasiswa, dapat disimpulkan bahwa layanan perpustakaan Universitas Muslim Indonesia telah memanfaatkan teknologi informasi dalam mendukung kegiatan pencarian katalog, peminjaman, perpanjangan buku, serta penyediaan koleksi digital.
 
-Dalam pelaksanaannya, masih ditemukan kendala berupa gangguan server dan jaringan, keterbatasan informasi koleksi, ketidaksesuaian status ketersediaan buku, serta kesulitan dalam penggunaan katalog digital.
+Dalam pelaksanaannya, masih ditemukan beberapa kendala berupa gangguan server dan jaringan, keterbatasan informasi koleksi, ketidaksesuaian status ketersediaan buku, serta kesulitan dalam penggunaan katalog digital.
 
-Temuan tersebut menjadi dasar perancangan arsitektur perangkat lunak yang berfokus pada peningkatan ketepatan informasi koleksi, ketersediaan layanan, dan kemudahan penggunaan.
+Permasalahan utama yang menjadi fokus perancangan adalah ketepatan informasi ketersediaan buku pada katalog digital. Permasalahan tersebut didukung oleh pengalaman mahasiswa yang menemukan buku pada sistem pencarian, tetapi tidak dapat memperoleh buku tersebut ketika hendak melakukan peminjaman.
+
+Berdasarkan temuan tersebut, perancangan arsitektur perangkat lunak layanan perpustakaan UMI difokuskan pada tiga atribut kualitas utama, yaitu:
+
+1. *Availability* (QA-01), untuk mendukung ketersediaan dan keberlangsungan layanan.
+2. *Functional Correctness* (QA-02), untuk mendukung ketepatan dan konsistensi informasi koleksi.
+3. *Usability* (QA-03), untuk meningkatkan kemudahan penggunaan sistem.
 
 Hasil wawancara memberikan bukti kualitatif mengenai pengalaman dan kebutuhan pengguna. Frekuensi terjadinya gangguan serta penyebab teknis ketidaksesuaian informasi masih memerlukan pengukuran dan pemeriksaan lebih lanjut.
+
+Seluruh temuan yang relevan digunakan sebagai dasar dalam penyusunan driver arsitektur dan pengambilan keputusan desain menggunakan metode Attribute-Driven Design (ADD) 3.0.
 
 ---
 
