@@ -1,11 +1,17 @@
-# Daftar pustaka
+# DAFTAR PUSTAKA
 
 | Nomor | Referensi IEEE | DOI atau URL |
-| --- | --- | --- |
-| [1] |  |  |
-| [2] |  |  |
-| [3] |  |  |
-| [4] |  |  |
-| [5] |  |  |
+|---|---|---|
+| [1] | Perpustakaan Utsman bin Affan Universitas Muslim Indonesia, “Profil Perpustakaan UMI.” [Online]. Accessed: Oct. 30, 2026. | [Website Resmi](https://library.umi.ac.id/profil-perpustakaan-umi/) |
+| [2] | Perpustakaan Utsman bin Affan Universitas Muslim Indonesia, “Panduan Pengguna Perpustakaan Utsman Bin Affan UMI.” [Online]. Accessed: Oct. 30, 2026. | [Website Resmi](https://library.umi.ac.id/home/panduan/) |
+| [3] | Kelompok 04 Bagian II, “Analisis dan Perancangan pada Layanan Perpustakaan Universitas Muslim Indonesia (UMI),” Laporan Tugas Kelompok I, Mata Kuliah Arsitektur Perangkat Lunak, Universitas Muslim Indonesia, Makassar, Indonesia, 2026. | Dokumen internal kelompok |
+| [4] | ISO/IEC, *Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — System and Software Quality Models*, ISO/IEC 25010:2011, Geneva, Switzerland, 2011. | [ISO](https://www.iso.org/standard/35733.html) |
+| [5] | L. Bass, P. Clements, and R. Kazman, *Software Architecture in Practice*, 4th ed. Boston, MA, USA: Addison-Wesley Professional, 2021. | [CMU Software Engineering Institute](https://www.sei.cmu.edu/library/software-architecture-in-practice-fourth-edition/) |
+| [6] | H. Cervantes and R. Kazman, *Designing Software Architectures: A Practical Approach*. Boston, MA, USA: Addison-Wesley Professional, 2016. | [InformIT](https://www.informit.com/store/designing-software-architectures-a-practical-approach-9780134390857) |
+| [7] | Kelompok 04 Bagian II, “Student Learning Platform,” Laporan Ujian Tengah Semester, Mata Kuliah Arsitektur Perangkat Lunak, Universitas Muslim Indonesia, Makassar, Indonesia, 2026. | Dokumen internal kelompok |
+
+---
+
+[Daftar Isi](../laporan/README.md) · [Beranda](../README.md)
 
 [Daftar isi](../laporan/README.md) · [Beranda](../README.md)
