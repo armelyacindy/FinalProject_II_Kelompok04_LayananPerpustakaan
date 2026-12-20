@@ -30,10 +30,10 @@ Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status a
 | BAB II | [laporan/02-driver.md](laporan/02-driver.md) | Besse Armelya Cindy Damayanti M. | Selesai |
 | BAB III | [laporan/03-iterasi-add.md](laporan/03-iterasi-add.md) | Annisa Meyti Friska Manurung |  |
 | BAB IV | [laporan/04-desain.md](laporan/04-desain.md) | Andi Tsabitha Hulwah |  |
-| BAB V | [laporan/05-evaluasi.md](laporan/05-evaluasi.md) |Wahyuningsih.S  |  |
-| BAB VI | [laporan/06-penutup.md](laporan/06-penutup.md) |Wahyuningsih.S |  |
+| BAB V | [laporan/05-evaluasi.md](laporan/05-evaluasi.md) |Wahyuningsih S.  |  |
+| BAB VI | [laporan/06-penutup.md](laporan/06-penutup.md) |Wahyuningsih S. |  |
 | Pustaka | [referensi/README.md](referensi/README.md) |  |  |
-| Lampiran A | [lampiran/A-adr.md](lampiran/A-adr.md) | Wahyuningsih.S  |  |
+| Lampiran A | [lampiran/A-adr.md](lampiran/A-adr.md) | Wahyuningsih S.  |  |
 | Lampiran B | [lampiran/B-wawancara.md](lampiran/B-wawancara.md) | Besse Armelya Cindy Damayanti M.| Selesai |
 | Lampiran C | [lampiran/C-pekerjaan.md](lampiran/C-pekerjaan.md) | Andi Tsabitha Hulwah|  |
 | ADR | [adr/README.md](adr/README.md) | Annisa Meyti Friska Manurung |  |
