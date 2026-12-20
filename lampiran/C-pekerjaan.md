@@ -2,6 +2,7 @@
 
 | Tanggal pembaruan | Verifikator |
 | --- | --- |
+| 20/12/2026 | Besse Armelya Cindy Damayanti M. |
 |  |  |
 
 ## Matriks pekerjaan
@@ -41,8 +42,11 @@
 
 ## Rekap status
 
-| Selesai | Tunda | Gagal | Total item |
-| --- | --- | --- | --- |
-|  |  |  |  |
+## Rekap status pekerjaan
+
+| Selesai | Tunda | Gagal | Belum diverifikasi | Total item |
+| --- | --- | --- | --- | --- |
+| 6 | 0 | 0 | 24 | 30 |
+
 
 [Matriks CSV](../kontribusi/matriks.csv) · [Tim](../kontribusi/README.md) · [Beranda](../README.md)
