@@ -32,12 +32,12 @@ Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status a
 | BAB IV | [laporan/04-desain.md](laporan/04-desain.md) | Andi Tsabitha Hulwah |  |
 | BAB V | [laporan/05-evaluasi.md](laporan/05-evaluasi.md) |Wahyuningsih S.  |  |
 | BAB VI | [laporan/06-penutup.md](laporan/06-penutup.md) |Wahyuningsih S. |  |
-| Pustaka | [referensi/README.md](referensi/README.md) |  |  |
+| Pustaka | [referensi/README.md](referensi/README.md) | Andi Tsabitha Hulwah|  |
 | Lampiran A | [lampiran/A-adr.md](lampiran/A-adr.md) | Wahyuningsih S.  |  |
 | Lampiran B | [lampiran/B-wawancara.md](lampiran/B-wawancara.md) | Besse Armelya Cindy Damayanti M.| Selesai |
 | Lampiran C | [lampiran/C-pekerjaan.md](lampiran/C-pekerjaan.md) | Andi Tsabitha Hulwah|  |
 | ADR | [adr/README.md](adr/README.md) | Wahyuningsih S. |  |
-| Diagram | [diagram/README.md](diagram/README.md) | |  |
+| Diagram | [diagram/README.md](diagram/README.md) |Andi Tsabitha Hulwah |  |
 | Pengujian | [pengujian/README.md](pengujian/README.md) |  |  |
 | Bukti evaluasi | [bukti-evaluasi/README.md](bukti-evaluasi/README.md) | Annisa Meyti Friska Manurung |  |
 | Kontribusi | [kontribusi/README.md](kontribusi/README.md) |  |  |
