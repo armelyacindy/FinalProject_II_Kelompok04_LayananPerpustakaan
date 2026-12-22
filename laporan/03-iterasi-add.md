@@ -62,7 +62,8 @@
 
 #### Langkah 6 · Sketsa dan keputusan desain
 
-![Gambar 3.1](../diagram/png/03-iterasi-1.png)
+![Gambar 3.1](../diagram/png/03-iterasi-1.png <img width="1840" height="1240" alt="03-iterasi1-struktur" src="https://github.com/user-attachments/assets/bd5c5564-1236-4fb9-85f2-1f6ea4087b28" />
+)
 
 [Draw.io](../diagram/sumber/03-iterasi-1.drawio) · [SVG](../diagram/svg/03-iterasi-1.svg) · [PNG](../diagram/png/03-iterasi-1.png)
 
