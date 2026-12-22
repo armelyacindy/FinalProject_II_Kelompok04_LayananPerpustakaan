@@ -1,9 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title">
-<title id="title">D02 · Pohon utilitas · Kanvas kosong</title>
-<rect width="1000" height="340" fill="#ffffff"/>
-<rect x="14" y="14" width="972" height="312" rx="12" fill="#fbfdff" stroke="#c8d7e0" stroke-width="2" stroke-dasharray="7 6"/>
-<g font-family="DejaVu Sans, sans-serif" text-anchor="middle">
-<text x="500" y="124" font-size="16" font-weight="bold" fill="#126963" letter-spacing="2">D02</text>
-<text x="500" y="175" font-size="28" font-weight="bold" fill="#1c3347">Pohon utilitas</text>
-<text x="500" y="216" font-size="19" fill="#516879">Ruang diagram</text>
-</g></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1512" height="904" viewBox="0 0 1512 904" role="img" aria-labelledby="title desc"><title id="title">Pohon utilitas layanan perpustakaan UMI</title><desc id="desc">Atribut kualitas, penyempurnaan, dan target untuk QA-02 (H, H), QA-03 (H, L) dan QA-01 (H, M). Nilai pertama menunjukkan kepentingan bisnis dan nilai kedua menunjukkan kesulitan teknis. H tinggi, M sedang, L rendah.</desc>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<path d="M264 540 H306 Q314 540 314 532 V196 Q314 188 322 188 H347" stroke="#404346" stroke-width="1.6" fill="none"/><path d="M345 182 L362 188 L345 194 Z" fill="#404346"/>
+<path d="M264 540 H347" stroke="#404346" stroke-width="1.6" fill="none"/><path d="M345 534 L362 540 L345 546 Z" fill="#404346"/>
+<path d="M264 540 H306 Q314 540 314 548 V796 Q314 804 322 804 H347" stroke="#404346" stroke-width="1.6" fill="none"/><path d="M345 798 L362 804 L345 810 Z" fill="#404346"/>
+<path d="M610 188 H649 Q657 188 657 180 V108 Q657 100 665 100 H687" stroke="#404346" stroke-width="1.6" fill="none"/><path d="M685 94 L702 100 L685 106 Z" fill="#404346"/>
+<path d="M610 188 H649 Q657 188 657 196 V268 Q657 276 665 276 H687" stroke="#404346" stroke-width="1.6" fill="none"/><path d="M685 270 L702 276 L685 282 Z" fill="#404346"/>
+<path d="M610 540 H687" stroke="#404346" stroke-width="1.6" fill="none"/><path d="M685 534 L702 540 L685 546 Z" fill="#404346"/>
+<path d="M610 804 H687" stroke="#404346" stroke-width="1.6" fill="none"/><path d="M685 798 L702 804 L685 810 Z" fill="#404346"/>
+<path d="M966 100 H1043" stroke="#404346" stroke-width="1.6" fill="none"/><path d="M1041 94 L1058 100 L1041 106 Z" fill="#404346"/>
+<path d="M966 276 H1043" stroke="#404346" stroke-width="1.6" fill="none"/><path d="M1041 270 L1058 276 L1041 282 Z" fill="#404346"/>
+<path d="M966 540 H1005 Q1013 540 1013 532 V460 Q1013 452 1021 452 H1043" stroke="#404346" stroke-width="1.6" fill="none"/><path d="M1041 446 L1058 452 L1041 458 Z" fill="#404346"/>
+<path d="M966 540 H1005 Q1013 540 1013 548 V620 Q1013 628 1021 628 H1043" stroke="#404346" stroke-width="1.6" fill="none"/><path d="M1041 622 L1058 628 L1041 634 Z" fill="#404346"/>
+<path d="M966 804 H1043" stroke="#404346" stroke-width="1.6" fill="none"/><path d="M1041 798 L1058 804 L1041 810 Z" fill="#404346"/>
+<rect id="utility" x="32" y="472" width="232" height="136" rx="8" fill="#5683ED" stroke="none" stroke-width="1"/>
+<text id="utility-line0" x="148" y="548.9" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="26" fill="#FFFFFF">Utility</text>
+<rect id="correctness" x="364" y="120" width="246" height="136" rx="8" fill="#7258E5" stroke="none" stroke-width="1"/>
+<text id="correctness-line0" x="487" y="181.6" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">Functional</text>
+<text id="correctness-line1" x="487" y="210.9" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">Correctness</text>
+<rect id="usability" x="364" y="472" width="246" height="136" rx="8" fill="#7258E5" stroke="none" stroke-width="1"/>
+<text id="usability-line0" x="487" y="548.2" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">Usability</text>
+<rect id="availability" x="364" y="736" width="246" height="136" rx="8" fill="#7258E5" stroke="none" stroke-width="1"/>
+<text id="availability-line0" x="487" y="812.2" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">Availability</text>
+<rect id="accuracy" x="704" y="32" width="262" height="136" rx="8" fill="#D82179" stroke="none" stroke-width="1"/>
+<text id="accuracy-line0" x="835" y="93.9" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="23" fill="#FFFFFF">Ketepatan data</text>
+<text id="accuracy-line1" x="835" y="121.9" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="23" fill="#FFFFFF">koleksi</text>
+<rect id="sync" x="704" y="208" width="262" height="136" rx="8" fill="#D82179" stroke="none" stroke-width="1"/>
+<text id="sync-line0" x="835" y="269.9" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="23" fill="#FFFFFF">Sinkronisasi</text>
+<text id="sync-line1" x="835" y="297.9" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="23" fill="#FFFFFF">status buku</text>
+<rect id="search" x="704" y="472" width="262" height="136" rx="8" fill="#D82179" stroke="none" stroke-width="1"/>
+<text id="search-line0" x="835" y="533.9" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="23" fill="#FFFFFF">Pencarian</text>
+<text id="search-line1" x="835" y="561.9" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="23" fill="#FFFFFF">mandiri</text>
+<rect id="uptime" x="704" y="736" width="262" height="136" rx="8" fill="#D82179" stroke="none" stroke-width="1"/>
+<text id="uptime-line0" x="835" y="797.9" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="23" fill="#FFFFFF">Akses katalog</text>
+<text id="uptime-line1" x="835" y="825.9" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="23" fill="#FFFFFF">dan peminjaman</text>
+<rect id="qa02-accuracy" x="1060" y="32" width="420" height="136" rx="8" fill="#EC6000" stroke="none" stroke-width="1"/>
+<text id="qa02-accuracy-line0" x="1270" y="67.3" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">QA-02 (H, H)</text>
+<text id="qa02-accuracy-line1" x="1270" y="94.1" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">Judul, status, dan lokasi rak</text>
+<text id="qa02-accuracy-line2" x="1270" y="121" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">sesuai dengan data acuan pada</text>
+<text id="qa02-accuracy-line3" x="1270" y="147.8" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">≥ 95 dari 100 sampel.</text>
+<rect id="qa02-sync" x="1060" y="208" width="420" height="136" rx="8" fill="#EC6000" stroke="none" stroke-width="1"/>
+<text id="qa02-sync-line0" x="1270" y="243.3" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">QA-02 (H, H)</text>
+<text id="qa02-sync-line1" x="1270" y="270.1" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">Status buku di katalog berubah</text>
+<text id="qa02-sync-line2" x="1270" y="297" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">≤ 5 detik setelah transaksi</text>
+<text id="qa02-sync-line3" x="1270" y="323.8" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">berhasil dicatat.</text>
+<rect id="qa03-task" x="1060" y="384" width="420" height="136" rx="8" fill="#EC6000" stroke="none" stroke-width="1"/>
+<text id="qa03-task-line0" x="1270" y="419.3" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">QA-03 (H, L)</text>
+<text id="qa03-task-line1" x="1270" y="446.1" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">≥ 9 dari 10 mahasiswa menemukan</text>
+<text id="qa03-task-line2" x="1270" y="473" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">judul, status, dan lokasi rak tanpa</text>
+<text id="qa03-task-line3" x="1270" y="499.8" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">bantuan dalam ≤ 2 menit.</text>
+<rect id="qa03-speed" x="1060" y="560" width="420" height="136" rx="8" fill="#EC6000" stroke="none" stroke-width="1"/>
+<text id="qa03-speed-line0" x="1270" y="608.7" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">QA-03 (H, L)</text>
+<text id="qa03-speed-line1" x="1270" y="635.5" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">Hasil pencarian tampil dalam</text>
+<text id="qa03-speed-line2" x="1270" y="662.4" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">waktu &lt; 2 detik.</text>
+<rect id="qa01-access" x="1060" y="736" width="420" height="136" rx="8" fill="#EC6000" stroke="none" stroke-width="1"/>
+<text id="qa01-access-line0" x="1270" y="771.3" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">QA-01 (H, M)</text>
+<text id="qa01-access-line1" x="1270" y="798.1" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">Pada setiap layanan, ≥ 99%</text>
+<text id="qa01-access-line2" x="1270" y="825" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">pemeriksaan berhasil selama</text>
+<text id="qa01-access-line3" x="1270" y="851.8" text-anchor="middle" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">7 hari pengamatan.</text>
+<rect id="legend" x="32" y="32" width="244" height="254" rx="15" fill="#FFFFFF" stroke="#464B4E" stroke-width="1.9"/>
+<text id="leg-title-0" x="52" y="69.5" text-anchor="start" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="700" font-size="22" fill="#23272B">Legenda</text>
+<rect id="key0" x="52" y="97" width="24" height="22" rx="3" fill="#5683ED" stroke="none" stroke-width="1"/>
+<text id="leg-0-0" x="90" y="114.9" text-anchor="start" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="400" font-size="20" fill="#23272B">Utility</text>
+<rect id="key1" x="52" y="139" width="24" height="22" rx="3" fill="#7258E5" stroke="none" stroke-width="1"/>
+<text id="leg-1-0" x="90" y="156.9" text-anchor="start" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="400" font-size="20" fill="#23272B">Atribut kualitas</text>
+<rect id="key2" x="52" y="190" width="24" height="22" rx="3" fill="#D82179" stroke="none" stroke-width="1"/>
+<text id="leg-2-0" x="90" y="196.4" text-anchor="start" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="400" font-size="20" fill="#23272B">Penyempurnaan</text>
+<text id="leg-2-1" x="90" y="219.4" text-anchor="start" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="400" font-size="20" fill="#23272B">atribut kualitas</text>
+<rect id="key3" x="52" y="242" width="24" height="22" rx="3" fill="#EC6000" stroke="none" stroke-width="1"/>
+<text id="leg-3-0" x="90" y="259.9" text-anchor="start" font-family="Arial, Liberation Sans, Helvetica, Roboto, sans-serif" font-weight="400" font-size="20" fill="#23272B">Skenario (ASR)</text>
+</svg>
