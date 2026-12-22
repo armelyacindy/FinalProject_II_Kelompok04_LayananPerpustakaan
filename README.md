@@ -29,7 +29,7 @@ Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status a
 | BAB I | [laporan/01-pendahuluan.md](laporan/01-pendahuluan.md) | Besse Armelya Cindy Damayanti M. | Selesai |
 | BAB II | [laporan/02-driver.md](laporan/02-driver.md) | Besse Armelya Cindy Damayanti M. | Selesai |
 | BAB III | [laporan/03-iterasi-add.md](laporan/03-iterasi-add.md) | Annisa Meyti Friska Manurung | Selesai |
-| BAB IV | [laporan/04-desain.md](laporan/04-desain.md) | Andi Tsabitha Hulwah |  |
+| BAB IV | [laporan/04-desain.md](laporan/04-desain.md) | Andi Tsabitha Hulwah | Selesai |
 | BAB V | [laporan/05-evaluasi.md](laporan/05-evaluasi.md) |Wahyuningsih S.  |  |
 | BAB VI | [laporan/06-penutup.md](laporan/06-penutup.md) |Wahyuningsih S. |  |
 | Pustaka | [referensi/README.md](referensi/README.md) | Andi Tsabitha Hulwah|  |
@@ -37,7 +37,7 @@ Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status a
 | Lampiran B | [lampiran/B-wawancara.md](lampiran/B-wawancara.md) | Besse Armelya Cindy Damayanti M.| Selesai |
 | Lampiran C | [lampiran/C-pekerjaan.md](lampiran/C-pekerjaan.md) | |  |
 | ADR | [adr/README.md](adr/README.md) | Wahyuningsih S. |  |
-| Diagram | [diagram/README.md](diagram/README.md) |Andi Tsabitha Hulwah | Selesai|
+| Diagram | [diagram/README.md](diagram/README.md) |Andi Tsabitha Hulwah | Selesai |
 | Pengujian | [pengujian/README.md](pengujian/README.md) |  |  |
 | Bukti evaluasi | [bukti-evaluasi/README.md](bukti-evaluasi/README.md) | Annisa Meyti Friska Manurung |  |
 | Kontribusi | [kontribusi/README.md](kontribusi/README.md) |  |  |
