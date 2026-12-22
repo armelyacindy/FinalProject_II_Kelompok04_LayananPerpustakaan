@@ -1,6 +1,0 @@
-digraph G {
-graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
-rankdir=LR; node[shape=box,style="rounded,filled"];
-i[shape=circle,label="",width=0.2,fillcolor=black];f[shape=doublecircle,label="",width=0.14,fillcolor=black];T[label="Tersedia"];D[label="Dipinjam"];L[label="Terlambat"];R[label="Perbaikan"];X[label="TidakAktif"];
-i->T; T->D[label="pinjam [lolos aturan] / catat event"];D->T[label="kembalikan"];D->D[label="perpanjang [ke-0, belum lewat tempo]"];D->L[label="lewatJatuhTempo"];L->T[label="kembalikan / hitung denda"];T->R[label="laporRusak"];R->T[label="selesaiPerbaikan"];R->X[label="hapusKoleksi"];X->f;
-}
