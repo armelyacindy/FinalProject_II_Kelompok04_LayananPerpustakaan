@@ -1,4 +1,5 @@
 # BAB IV · Desain arsitektur dan views
+**Penanggung Jawab:** Andi Tsabitha Hulwah
 
 ## 4.1 Ikhtisar struktur dan views
 
