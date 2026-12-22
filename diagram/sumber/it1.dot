@@ -1,5 +1,0 @@
-digraph G {
-graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
-rankdir=LR; W[label="Katalog Web,\nPanel Sirkulasi,\nPembaca Digital"];G[label="API Gateway"];C[label="Catalog\nService"];R[label="Circulation\nService"];D[label="Digital Collection\nService"];AU[label="Auth\nService"];DB[label="PostgreSQL",shape=cylinder];ES[label="Elasticsearch",shape=cylinder];SI[label="SIAKAD",style="filled,dashed",fillcolor=white];PD[label="Penyedia Koleksi\nDigital",style="filled,dashed",fillcolor=white];
-W->G; G->{C R D AU}; C->ES; R->DB; AU->SI; D->PD;
-}
