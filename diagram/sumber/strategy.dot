@@ -1,9 +1,0 @@
-digraph G {
-graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
-rankdir=BT;
-I[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD>&laquo;interface&raquo;<BR/><B>AturanPinjam</B></TD></TR><HR/><TR><TD BORDER="0"> </TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ validasi(a, e): Hasil</TD></TR><TR><TD ALIGN="LEFT" BORDER="0">+ jatuhTempo(tgl): Date</TD></TR></TABLE>>];
-P[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD><B>AturanPuba</B></TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">- maksBuku = 5</TD></TR><TR><TD ALIGN="LEFT" BORDER="0">- lamaHari = 7</TD></TR><TR><TD ALIGN="LEFT" BORDER="0">- maksPerpanjang = 1</TD></TR><TR><TD ALIGN="LEFT" BORDER="0">- dendaPerHari = 1000</TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ validasi(a, e): Hasil</TD></TR><TR><TD ALIGN="LEFT" BORDER="0">+ jatuhTempo(tgl): Date</TD></TR></TABLE>>];
-F[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD><B>AturanFikom</B></TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">- bacaDiTempat = true</TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ validasi(a, e): Hasil</TD></TR><TR><TD ALIGN="LEFT" BORDER="0">+ jatuhTempo(tgl): Date</TD></TR></TABLE>>];
-C[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD><B>LayananPeminjaman</B></TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">- aturan: AturanPinjam</TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ pinjam(a, e): Peminjaman</TD></TR></TABLE>>];
-P->I[arrowhead=empty,style=dashed];F->I[arrowhead=empty,style=dashed];C->I[arrowhead=vee,constraint=false];{rank=same;C;I}
-}
