@@ -1,9 +1,0 @@
-digraph G {
-graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
-rankdir=LR; U[label="Utility",fillcolor="#2F4B7C",fontcolor=white];
-F[label="Functional Correctness"];A[label="Availability"];B[label="Usability"];
-F1[label="Ketepatan data"];F2[label="Ketepatan waktu status"];A1[label="Akses katalog & peminjaman"];B1[label="Pencarian mandiri"];
-s1[label="QA-02a (H,H): ≥95/100 sampel sesuai",fillcolor="#FFE8CC"];s2[label="QA-02b (H,H): status tampil ≤5 detik",fillcolor="#FFE8CC"];
-s3[label="QA-01 (H,M): ketersediaan ≥99% per 7 hari",fillcolor="#FFE8CC"];s4[label="QA-03a (H,L): ≥9/10 berhasil ≤2 menit",fillcolor="#FFE8CC"];s5[label="QA-03b (H,L): respons pencarian <2 detik",fillcolor="#FFE8CC"];
-U->{F A B}; F->{F1 F2}; A->A1; B->B1; F1->s1; F2->s2; A1->s3; B1->{s4 s5};
-}
