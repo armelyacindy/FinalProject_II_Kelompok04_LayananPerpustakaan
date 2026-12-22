@@ -1,5 +1,0 @@
-digraph G {
-graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
-rankdir=LR; G[label="API Gateway\nhealth check 5 dtk\n+ pengalihan"];C1[label="Catalog #1"];C2[label="Catalog #2"];R1[label="Circulation #1"];R2[label="Circulation #2"];P[label="PostgreSQL\nprimer",shape=cylinder];RP[label="PostgreSQL\nreplika",shape=cylinder];O[label="Monitoring\n& alarm",fillcolor="#FFF2CC"];
-G->{C1 C2 R1 R2}; R1->P; R2->P; P->RP[label="replikasi"]; O->{G P}[style=dashed];
-}
