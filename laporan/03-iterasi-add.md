@@ -157,7 +157,8 @@ ON peminjaman (eksemplar_id) WHERE tanggal_kembali IS NULL;
 
 #### Langkah 6 · Sketsa dan keputusan desain
 
-![Gambar 3.2](../diagram/png/04-iterasi-2.png)
+![Gambar 3.2](../diagram/png/04-iterasi-2.png <img width="1840" height="1240" alt="03-iterasi2-sinkronisasi" src="https://github.com/user-attachments/assets/5ec540b4-0432-46a1-bb73-d1424b0f6a95" />
+)
 
 [Draw.io](../diagram/sumber/04-iterasi-2.drawio) · [SVG](../diagram/svg/04-iterasi-2.svg) · [PNG](../diagram/png/04-iterasi-2.png)
 
@@ -232,7 +233,8 @@ Mekanisme sinkronisasi ditetapkan. Iterasi 3 menangani kegagalan instans.
 
 #### Langkah 6 · Sketsa dan keputusan desain
 
-![Gambar 3.3](../diagram/png/05-iterasi-3.png)
+![Gambar 3.3](../diagram/png/05-iterasi-3.png <img width="1840" height="1320" alt="03-iterasi3-ketersediaan" src="https://github.com/user-attachments/assets/c15891bb-5f2c-4572-863d-8a2eccacbaa0" />
+)
 
 [Draw.io](../diagram/sumber/05-iterasi-3.drawio) · [SVG](../diagram/svg/05-iterasi-3.svg) · [PNG](../diagram/png/05-iterasi-3.png)
 
@@ -282,7 +284,8 @@ Layanan utama memiliki cadangan. Iterasi 4 menangani pencarian dan aturan akses.
 | CRN-02 | 1. Cek peran hanya di antarmuka | Sederhana | Dapat dilewati | Tidak |
 | CRN-02 | 2. Token dan RBAC di Gateway dan layanan | Perlindungan berlapis | Perlu integrasi akun | **Dipilih** |
 
-![Gambar 3.4](../diagram/png/06-iterasi-4.png)
+![Gambar 3.4](../diagram/png/06-iterasi-4.png <img width="1840" height="1240" alt="03-iterasi4-pencarian-akses" src="https://github.com/user-attachments/assets/3835a967-12c9-4a64-9acb-35f0f2b71e20" />
+)
 
 **Gambar 3.4** Pencarian, aturan akses, dan keamanan (QA-03, UC-01, CON-01, CON-02, CRN-02)
 
