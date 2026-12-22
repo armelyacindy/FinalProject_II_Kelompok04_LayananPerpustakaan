@@ -28,7 +28,7 @@ Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status a
 | --- | --- | --- | :---: |
 | BAB I | [laporan/01-pendahuluan.md](laporan/01-pendahuluan.md) | Besse Armelya Cindy Damayanti M. | Selesai |
 | BAB II | [laporan/02-driver.md](laporan/02-driver.md) | Besse Armelya Cindy Damayanti M. | Selesai |
-| BAB III | [laporan/03-iterasi-add.md](laporan/03-iterasi-add.md) | Annisa Meyti Friska Manurung |  |
+| BAB III | [laporan/03-iterasi-add.md](laporan/03-iterasi-add.md) | Annisa Meyti Friska Manurung | Selesai |
 | BAB IV | [laporan/04-desain.md](laporan/04-desain.md) | Andi Tsabitha Hulwah |  |
 | BAB V | [laporan/05-evaluasi.md](laporan/05-evaluasi.md) |Wahyuningsih S.  |  |
 | BAB VI | [laporan/06-penutup.md](laporan/06-penutup.md) |Wahyuningsih S. |  |
