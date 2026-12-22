@@ -1,0 +1,5 @@
+digraph G {
+graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
+rankdir=LR; R[label="Circulation\nService"];DB[label="PostgreSQL\n(data + outbox)",shape=cylinder];P[label="Outbox Relay"];Q[label="RabbitMQ\nantrean durable"];U[label="Index Updater\n(idempoten)"];N[label="Notification\nService"];E[label="Elasticsearch",shape=cylinder];C[label="Catalog\nService"];
+R->DB[label="1 transaksi"];P->DB[label="baca"];P->Q[label="publish"];Q->U[label="subscribe"];Q->N[label="subscribe"];U->E[label="versi baru"];C->E[label="cari"];C->DB[label="fallback (replika)",style=dashed];
+}

@@ -1,0 +1,7 @@
+digraph G {
+graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
+rankdir=LR; nodesep=0.22; node[shape=component];
+W[label="«component»\nKatalog Web / Panel /\nPembaca"];G[label="«component»\nAPI Gateway"];C[label="«component»\nCatalog Service"];R[label="«component»\nCirculation Service"];D[label="«component»\nDigital Collection"];AU[label="«component»\nAuth Service"];N[label="«component»\nNotification Service"];P[label="«component»\nOutbox Relay"];U[label="«component»\nIndex Updater"];
+node[shape=circle,width=0.18,height=0.18,fixedsize=true,label="",fillcolor=white]; ia[xlabel="IAPI"];ic[xlabel="ISearch"];ir[xlabel="ICirculation"];id[xlabel="IDigital"];iu[xlabel="IAuth"];ie[xlabel="IEvent"];
+G->ia[dir=none];W->ia[style=dashed,arrowhead=vee]; C->ic[dir=none];G->ic[style=dashed]; R->ir[dir=none];G->ir[style=dashed]; D->id[dir=none];G->id[style=dashed]; AU->iu[dir=none];G->iu[style=dashed]; P->ie[dir=none];U->ie[style=dashed];N->ie[style=dashed]; R->P[style=dashed,label="outbox"];
+}

@@ -1,0 +1,9 @@
+digraph G {
+graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
+rankdir=BT;
+T[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD>&laquo;interface&raquo;<BR/><B>KoleksiDigitalPort</B></TD></TR><HR/><TR><TD BORDER="0"> </TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ cari(q): List&lt;Koleksi&gt;</TD></TR><TR><TD ALIGN="LEFT" BORDER="0">+ tautanAkses(id, anggota): URL</TD></TR></TABLE>>];
+A[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD><B>PenyediaDigitalAdapter</B></TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">- klien: KlienPenyedia</TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ cari(q): List&lt;Koleksi&gt;</TD></TR><TR><TD ALIGN="LEFT" BORDER="0">+ tautanAkses(id, anggota): URL</TD></TR></TABLE>>];
+M[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD>&laquo;adaptee&raquo;<BR/><B>KlienPenyedia</B></TD></TR><HR/><TR><TD BORDER="0"> </TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ (operasi eksternal,</TD></TR><TR><TD ALIGN="LEFT" BORDER="0">   kontrak belum dikonfirmasi)</TD></TR></TABLE>>];
+C[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD><B>DigitalCollectionService</B></TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">- port: KoleksiDigitalPort</TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ buka(id): URL</TD></TR></TABLE>>];
+A->T[arrowhead=empty,style=dashed];M->A[dir=back,arrowtail=vee];C->T[arrowhead=vee,constraint=false];{rank=same;A;M}{rank=same;C;T}
+}

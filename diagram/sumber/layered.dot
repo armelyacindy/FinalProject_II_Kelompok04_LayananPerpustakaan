@@ -1,0 +1,10 @@
+digraph G {
+graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
+rankdir=TB; nodesep=0.3; ranksep=0.3; node[width=4.6];
+a[label="Presentation layer\nKatalog Web, Panel Sirkulasi,\nPembaca Koleksi Digital"];
+g[label="API Gateway\nrouting, health check, kontrol akses"];
+b[label="Business logic layer\nCatalog, Circulation, Auth, Notification,\nDigital Collection, Index Updater"];
+d[label="Data layer\nElasticsearch, PostgreSQL,\nObject Storage + CDN",shape=cylinder];
+x[label="Sistem eksternal\nSIAKAD, Penyedia Koleksi Digital",style="filled,dashed",fillcolor=white];
+a->g->b->d; b->x[constraint=false]; d->x[style=invis];
+}

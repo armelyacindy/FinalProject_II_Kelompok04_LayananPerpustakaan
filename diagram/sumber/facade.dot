@@ -1,0 +1,12 @@
+digraph G {
+graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
+rankdir=TB;
+G[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD><B>SirkulasiController</B></TD></TR><HR/><TR><TD BORDER="0"> </TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ postPeminjaman()</TD></TR><TR><TD ALIGN="LEFT" BORDER="0">+ postPengembalian()</TD></TR></TABLE>>];
+F[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD><B>SirkulasiFacade</B></TD></TR><HR/><TR><TD BORDER="0"> </TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ pinjam(anggotaId, barcode)</TD></TR><TR><TD ALIGN="LEFT" BORDER="0">+ kembalikan(barcode)</TD></TR><TR><TD ALIGN="LEFT" BORDER="0">+ perpanjang(pinjamId)</TD></TR></TABLE>>];
+A[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD><B>AnggotaRepository</B></TD></TR><HR/><TR><TD BORDER="0"> </TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ kunci(id): Anggota</TD></TR></TABLE>>];
+E[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD><B>EksemplarRepository</B></TD></TR><HR/><TR><TD BORDER="0"> </TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ kunci(barcode)</TD></TR></TABLE>>];
+R[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD>&laquo;interface&raquo;<BR/><B>AturanPinjam</B></TD></TR><HR/><TR><TD BORDER="0"> </TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ validasi()</TD></TR></TABLE>>];
+P[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD><B>PeminjamanRepository</B></TD></TR><HR/><TR><TD BORDER="0"> </TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ simpan(p)</TD></TR></TABLE>>];
+O[shape=plain,style="",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF1FB"><TR><TD><B>OutboxRepository</B></TD></TR><HR/><TR><TD BORDER="0"> </TD></TR><HR/><TR><TD ALIGN="LEFT" BORDER="0">+ tambah(ev)</TD></TR></TABLE>>];
+G->F[arrowhead=vee,style=dashed];F->{A E R P O}[arrowhead=vee,style=dashed];
+}

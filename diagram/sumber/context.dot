@@ -1,0 +1,9 @@
+digraph G {
+graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
+rankdir=LR;
+m[label="Mahasiswa / Dosen"];p[label="Staf PUBA"];f[label="Staf FIKOM"];a[label="Pengelola / Tim TI"];
+s[label="«sistem»\nLayanan Perpustakaan UMI\n(Student Learning Platform)",fillcolor="#2F4B7C",fontcolor=white,height=1.2,width=2.4];
+x[label="«eksternal»\nSIAKAD",style="filled,dashed",fillcolor=white];y[label="«eksternal»\nPenyedia Koleksi Digital",style="filled,dashed",fillcolor=white];
+m->s[label="cari, perpanjang,\nakses digital, pengingat"];p->s[label="pinjam, kembali"];f->s[label="data koleksi fakultas"];a->s[label="kebijakan, pantau"];
+s->x[label="verifikasi akun"];s->y[label="akses konten digital"];
+}

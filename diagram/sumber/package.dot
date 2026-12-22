@@ -1,0 +1,6 @@
+digraph G {
+graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
+rankdir=LR; node[shape=folder];
+a[label="presentation\n(web, controller)"];b[label="application\n(SirkulasiFacade, use case)"];c[label="domain\n(entitas, AturanPinjam, port)"];d[label="infrastructure\n(repository, MocoAdapter,\nbroker, search)"];
+edge[style=dashed,arrowhead=vee]; a->b; b->c; d->c[label="implements"];
+}
