@@ -1,7 +1,0 @@
-digraph G {
-graph [fontname="Carlito", dpi=220, pad=0.1, nodesep=0.3, ranksep=0.4]; node [fontname="Carlito", fontsize=10, shape=box, style=filled, fillcolor="#EAF1FB", color="#2F4B7C"]; edge [fontname="Carlito", fontsize=9, color="#333333"];
-rankdir=TB; nodesep=0.2; UI[label="Antarmuka pengguna (tiga)"];G[label="API Gateway"];
-a[label="Catalog\nService"];b[label="Circulation\nService"];c[label="Digital Collection\nService"];e[label="Auth\nService"];n[label="Notification\nService"];
-db[label="Basis data & indeks per kebutuhan:\nPostgreSQL, Elasticsearch, Object Storage",shape=cylinder,width=4.5];
-UI->G;G->{a b c e};{a b c}->db; b->n[style=dashed,label="event"];
-}
