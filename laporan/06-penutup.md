@@ -1,5 +1,7 @@
 # BAB VI · Penutup
 
+**Penanggung Jawab:** Wahyuningsih S.
+
 ## 6.1 Kesimpulan dan Rekomendasi
 
 Perancangan arsitektur layanan perpustakaan UMI dengan metode ADD 3.0 berangkat dari ketidaksesuaian informasi ketersediaan buku pada katalog digital. Rancangan menggunakan gaya *service-based* dengan PostgreSQL sebagai sumber kebenaran dan Elasticsearch sebagai salinan baca. Perubahan status dikirim melalui *transactional outbox* dan RabbitMQ, sedangkan ketersediaan didukung dua instans layanan utama, basis data primer–replika, dan pemantauan terpusat.
