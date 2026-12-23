@@ -3,7 +3,7 @@
 | Kode | Nama anggota | Akun GitHub | Tanggung jawab |
 | --- | --- | --- | --- |
 | A1 |  |  |  |
-| A2 |  |  |  |
+| A2 | Wahyuningsih S. |  |  |
 | A3 |  |  |  |
 | A4 |  |  |  |
 
