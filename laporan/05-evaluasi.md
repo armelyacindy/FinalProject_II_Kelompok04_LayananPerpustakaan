@@ -36,8 +36,6 @@ Perbandingan berbobot dari UTS memberi skor 2,95 untuk panggilan langsung dan 3,
 
 ## 5.2 Architecture Decision Record (ADR)
 
-## 5.2 Architecture Decision Record (ADR)
-
 Keputusan berdampak besar dirangkum pada tabel berikut. ADR-001 ditampilkan lengkap karena menangani ASR utama (QA-02); ADR-002 sampai ADR-007 dimuat pada Lampiran A dan seluruhnya disimpan di folder `/adr`. Format ADR mengacu pada Nygard [13] dan template tugas.
 
 Status diterima berarti disetujui pada tingkat rancangan, bukan terbukti melalui pengujian.
@@ -71,9 +69,6 @@ Status diterima berarti disetujui pada tingkat rancangan, bukan terbukti melalui
 [Catatan keputusan](../adr/README.md) · [Lampiran A](../lampiran/A-adr.md)
 
 ## 5.3 Pelacakan driver ke keputusan
-
-
-## 5.3 Pelacakan Driver ke Keputusan
 
 **Tabel 5.6 Matriks Pelacakan Driver**
 
