@@ -34,12 +34,11 @@
 | T23 | Pola desain 2 |  |  |  |  |  |
 | T24 | Pola desain 3 |  |  |  |  |  |
 | T25 | Pemetaan 4+1 dan cloud |  |  |  |  |  |
-| T26 | Evaluasi dan ADR | A2 | Selesai |  |  |  |
-| T27 | Matriks pelacakan driver | A2 | Selesai |  |  |  |
-| T28 | Pengujian aktual skenario kualitas | A2 |  Selesai  |  |  |  |
-| T29 | Repositori dan bukti kontribusi | A2 | Selesai |  |  |  |
-| T30 | Kesimpulan, referensi dan finalisasi | A2 | Selesai |  |  |  |
-
+| T26 | Evaluasi ATAM dan ADR | A2 | Selesai | [BAB V Subbab 5.1–5.2](../laporan/05-evaluasi.md), [Lampiran A](A-adr.md) dan [ADR](../adr/) | - | - |
+| T27 | Matriks pelacakan driver | A2 | Selesai | [BAB V Subbab 5.3 Tabel 5.6](../laporan/05-evaluasi.md) | - | - |
+| T28 | Pengujian aktual skenario kualitas | A2 | Tunda | [Rencana Pengujian](../pengujian/README.md) dan [Bukti Evaluasi](../bukti-evaluasi/README.md) | Sistem masih berada pada tahap perancangan arsitektur. Pengujian aktual QA-01, QA-02 dan QA-03 dilakukan setelah prototipe tersedia. | Setelah prototipe tersedia |
+| T29 | Repositori dan bukti kontribusi | A2 | Selesai | [Dokumentasi Kontribusi](../kontribusi/README.md) dan [Matriks Pekerjaan](../kontribusi/matriks.csv) | - | - |
+| T30 | Kesimpulan, referensi dan finalisasi | A2 | Selesai | [BAB VI](../laporan/06-penutup.md) dan [Daftar Pustaka](../referensi/README.md) | - | - |
 ## Rekap status
 
 ## Rekap status pekerjaan
