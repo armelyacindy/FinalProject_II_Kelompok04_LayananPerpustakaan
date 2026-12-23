@@ -3,7 +3,7 @@
 | Kode | Nama anggota | Akun GitHub | Tanggung jawab |
 | --- | --- | --- | --- |
 | A1 |  |  |  |
-| A2 | Wahyuningsih S. |  |  |
+| A2 | Wahyuningsih S. |[@wahyuningsihsupardi-max](https://github.com/wahyuningsihsupardi-max) | BAB V, BAB VI,Lampiran A, ADR, Pengujian |
 | A3 |  |  |  |
 | A4 |  |  |  |
 
