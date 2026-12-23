@@ -108,7 +108,6 @@
 | 2 | QA-02 | Functional Correctness | Minimal 95 dari 100 data sesuai dan sinkronisasi maksimal 5 detik. | Belum diukur. | Belum dapat disimpulkan. |
 | 3 | QA-03 | Usability | Minimal 9 dari 10 mahasiswa berhasil dalam maksimal 2 menit. | Belum diukur. | Belum dapat disimpulkan. |
 
-**Catatan:** Seluruh target merupakan kriteria pengujian yang diusulkan. Pengujian langsung belum dilaksanakan sehingga hasil aktual belum dapat dinyatakan berhasil atau gagal.
 
 
 [Lembar pengukuran](format-pengukuran.csv) · [Kode pengujian](uji_model.py) · [Bukti evaluasi](../bukti-evaluasi/README.md) · [Beranda](../README.md)
