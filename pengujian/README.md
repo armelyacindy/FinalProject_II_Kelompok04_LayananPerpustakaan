@@ -1,9 +1,5 @@
 # Pengujian skenario kualitas
 
-## Rencana pengujian
-
-## 5.X Pengujian Skenario QA-02 (Functional Correctness)
-
 ### A. Skenario Pengujian
 
 | **Aspek** | **Isian** |
