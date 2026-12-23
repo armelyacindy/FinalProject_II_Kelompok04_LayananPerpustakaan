@@ -34,11 +34,11 @@
 | T23 | Pola desain 2 |  |  |  |  |  |
 | T24 | Pola desain 3 |  |  |  |  |  |
 | T25 | Pemetaan 4+1 dan cloud |  |  |  |  |  |
-| T26 | Evaluasi dan ADR |  |  |  |  |  |
-| T27 | Matriks pelacakan driver |  |  |  |  |  |
-| T28 | Pengujian aktual skenario kualitas |  |  |  |  |  |
-| T29 | Repositori dan bukti kontribusi |  |  |  |  |  |
-| T30 | Kesimpulan, referensi dan finalisasi |  |  |  |  |  |
+| T26 | Evaluasi dan ADR | A2 | Selesai |  |  |  |
+| T27 | Matriks pelacakan driver | A2 | Selesai |  |  |  |
+| T28 | Pengujian aktual skenario kualitas | A2 |  Selesai  |  |  |  |
+| T29 | Repositori dan bukti kontribusi | A2 | Selesai |  |  |  |
+| T30 | Kesimpulan, referensi dan finalisasi | A2 | Selesai |  |  |  |
 
 ## Rekap status
 
