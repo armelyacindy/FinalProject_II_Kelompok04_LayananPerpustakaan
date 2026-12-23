@@ -11,7 +11,7 @@
 |---|---|
 | Metode dan alasan | ATAM yang disederhanakan, karena mampu menunjukkan risiko, titik sensitivitas, dan trade-off antar-atribut kualitas. |
 | Ruang lingkup | Skenario QA-01, QA-02, dan QA-03 dari utility tree. |
-| Peserta / tanggal | Wahyuningsih S. |
+| Peserta | Wahyuningsih S. |
 | Artefak desain | Gambar 3.1–3.4, views pada BAB IV, dan ADR-001 sampai ADR-007. |
 
 ### Tabel 5.2 Analisis Skenario
