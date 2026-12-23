@@ -1,34 +1,114 @@
 # Pengujian skenario kualitas
 
-### A. Skenario Pengujian
+## 5.1 Rencana Pengujian
 
-| **Aspek** | **Isian** |
+### Tabel 5.1 Rencana Pengujian QA-01
+
+| Aspek | Isian |
+|---|---|
+| ID skenario | QA-01 |
+| Tujuan | Menguji ketersediaan layanan ketika salah satu instans Catalog Service mengalami gangguan. |
+| Target | Ketersediaan layanan minimal 99% selama 7 hari. |
+| Metode | Pengujian availability dan simulasi kegagalan instans. |
+| Prasyarat | Dua instans Catalog Service tersedia dan API Gateway telah dikonfigurasi. |
+| Lingkungan | API Gateway, Catalog Service, dan PostgreSQL. |
+| Data uji | Permintaan akses katalog dan kondisi salah satu instans tidak aktif. |
+| Alat ukur | Monitoring layanan, health check, dan pencatatan waktu respons. |
+| Pelaksana dan tanggal | Tim pengembang, tanggal pelaksanaan belum ditentukan. |
+
+### Tabel 5.2 Rencana Pengujian QA-02
+
+| Aspek | Isian |
 |---|---|
 | ID skenario | QA-02 |
-| Tujuan | Menguji ketepatan informasi judul, status ketersediaan, dan lokasi rak setelah transaksi peminjaman atau pengembalian. |
-| Target | Minimal 95 dari 100 sampel sesuai data acuan dan pembaruan status maksimal 5 detik. |
-| Metode | Pengujian transaksi dan perbandingan data katalog dengan data acuan. |
-| Prasyarat | Data koleksi tersedia, transaksi dapat dilakukan, dan mekanisme sinkronisasi telah dikonfigurasi. |
-| Lingkungan | Circulation Service, PostgreSQL, RabbitMQ, Index Updater, Elasticsearch, dan Catalog Service. |
-| Data uji | 100 sampel data koleksi yang telah dikonfirmasi petugas. |
-| Alat ukur | Database, stopwatch, log transaksi, dan pencatatan perubahan status. |
-| Pelaksana dan tanggal | Kelompok 04 Bagian II / [tanggal pengujian]. |
+| Tujuan | Menguji kesesuaian status buku antara PostgreSQL, RabbitMQ, Elasticsearch, dan katalog. |
+| Target | Minimal 95 dari 100 data sesuai dan sinkronisasi maksimal 5 detik. |
+| Metode | Pengujian fungsional dan pengujian sinkronisasi data. |
+| Prasyarat | PostgreSQL, RabbitMQ, Elasticsearch, dan Catalog Service tersedia. |
+| Lingkungan | Sistem layanan perpustakaan dan basis data. |
+| Data uji | 100 data buku dengan perubahan status ketersediaan. |
+| Alat ukur | Pemeriksaan data, pencatatan waktu sinkronisasi, dan log sistem. |
+| Pelaksana dan tanggal | Tim pengembang, tanggal pelaksanaan belum ditentukan. |
 
-### B. Langkah Pengujian
+### Tabel 5.3 Rencana Pengujian QA-03
 
-| **Langkah** | **Tindakan** | **Hasil yang Diharapkan** | **Ukuran Respons** |
+| Aspek | Isian |
+|---|---|
+| ID skenario | QA-03 |
+| Tujuan | Menguji kemudahan mahasiswa dalam mencari buku berdasarkan judul, status, dan lokasi rak. |
+| Target | Minimal 9 dari 10 mahasiswa berhasil menemukan buku dalam waktu maksimal 2 menit. |
+| Metode | Pengujian usability melalui penyelesaian tugas pencarian buku. |
+| Prasyarat | Halaman katalog dan data buku tersedia. |
+| Lingkungan | Prototipe atau aplikasi layanan perpustakaan berbasis web. |
+| Data uji | Kata kunci judul buku, status ketersediaan, dan lokasi rak. |
+| Alat ukur | Stopwatch dan lembar pengamatan pengujian. |
+| Pelaksana dan tanggal | Tim pengembang dan 10 mahasiswa, tanggal pelaksanaan belum ditentukan. |
+
+## 5.2 Langkah Pengujian
+
+### Tabel 5.4 Langkah Pengujian QA-01
+
+| Langkah | Tindakan | Hasil yang Diharapkan | Ukuran Respons |
 |---|---|---|---|
-| 1 | Memasukkan dan memeriksa 100 sampel data koleksi berdasarkan data acuan. | Data judul, status, dan lokasi rak tersimpan dengan benar. | 100 sampel diperiksa. |
-| 2 | Melakukan transaksi peminjaman dan pengembalian buku melalui Circulation Service. | Status buku berubah sesuai transaksi dan event dikirim melalui RabbitMQ. | Transaksi tercatat dengan benar. |
-| 3 | Memeriksa kembali informasi koleksi pada katalog setelah proses sinkronisasi. | Informasi katalog sesuai dengan data acuan. | Minimal 95/100 sampel sesuai dan pembaruan maksimal 5 detik. |
+| 1 | Menjalankan dua instans Catalog Service. | Kedua instans dapat berjalan. | Status kedua instans aktif. |
+| 2 | Mengaktifkan health check API Gateway setiap 5 detik. | API Gateway dapat memantau kondisi layanan. | Pemeriksaan setiap 5 detik. |
+| 3 | Menghentikan salah satu instans Catalog Service. | API Gateway mendeteksi instans yang mengalami gangguan. | Status instans tidak aktif terdeteksi. |
+| 4 | Mengirim permintaan akses katalog. | Permintaan dialihkan ke instans yang masih aktif. | Layanan tetap dapat diakses. |
+| 5 | Melakukan pemantauan selama 7 hari. | Ketersediaan layanan mencapai target minimal 99%. | Minimal 9.980 dari 10.080 pemeriksaan berhasil. |
 
+### Tabel 5.5 Langkah Pengujian QA-02
 
-## Hasil pengujian
+| Langkah | Tindakan | Hasil yang Diharapkan | Ukuran Respons |
+|---|---|---|---|
+| 1 | Menyiapkan 100 data buku pada PostgreSQL. | Data buku tersimpan dengan benar. | 100 data tersedia. |
+| 2 | Memeriksa data awal pada PostgreSQL. | Data awal dapat dibaca sebagai data referensi. | Data sesuai dengan data uji. |
+| 3 | Melakukan perubahan status buku. | Perubahan status berhasil disimpan. | Status pada PostgreSQL berubah. |
+| 4 | Memeriksa pesan perubahan pada RabbitMQ. | Pesan perubahan status berhasil dikirim. | Pesan diterima oleh konsumen. |
+| 5 | Memeriksa pembaruan pada Elasticsearch. | Data indeks diperbarui sesuai perubahan. | Sinkronisasi maksimal 5 detik. |
+| 6 | Membandingkan data katalog dengan PostgreSQL. | Status buku pada katalog sesuai dengan data utama. | Minimal 95 dari 100 data sesuai. |
 
-| ID | Hasil aktual | Kesesuaian target | Keterbatasan | Bukti |
-| --- | --- | --- | --- | --- |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+### Tabel 5.6 Langkah Pengujian QA-03
+
+| Langkah | Tindakan | Hasil yang Diharapkan | Ukuran Respons |
+|---|---|---|---|
+| 1 | Menyiapkan 10 mahasiswa sebagai responden. | Responden siap mengikuti pengujian. | 10 responden tersedia. |
+| 2 | Membuka halaman katalog perpustakaan. | Halaman katalog dapat ditampilkan. | Halaman berhasil dibuka. |
+| 3 | Memasukkan kata kunci judul buku. | Sistem menampilkan buku yang sesuai. | Hasil pencarian tampil. |
+| 4 | Memeriksa status ketersediaan buku. | Informasi status buku dapat ditemukan. | Status buku terlihat jelas. |
+| 5 | Mencari lokasi rak buku. | Lokasi rak dapat diketahui. | Informasi rak ditampilkan. |
+| 6 | Mencatat waktu penyelesaian pencarian. | Waktu pencarian dapat diukur. | Maksimal 2 menit per responden. |
+
+## 5.3 Hasil Pengujian
+
+### Tabel 5.7 Hasil Pengujian QA-01
+
+| ID | Hasil Aktual | Kesesuaian Target | Keterbatasan | Bukti |
+|---|---|---|---|---|
+| QA-01 | Belum dilakukan pengukuran availability secara langsung. | Belum dapat ditentukan. | Pemantauan selama 7 hari dan simulasi gangguan belum dilaksanakan. | Rancangan arsitektur dan konfigurasi health check. |
+
+### Tabel 5.8 Hasil Pengujian QA-02
+
+| ID | Hasil Aktual | Kesesuaian Target | Keterbatasan | Bukti |
+|---|---|---|---|---|
+| QA-02 | Pengujian terhadap 100 data buku belum dilakukan secara langsung. | Belum dapat ditentukan. | Integrasi PostgreSQL, RabbitMQ, Elasticsearch, dan katalog belum diuji secara langsung. | Rancangan alur sinkronisasi data dan diagram arsitektur. |
+
+### Tabel 5.9 Hasil Pengujian QA-03
+
+| ID | Hasil Aktual | Kesesuaian Target | Keterbatasan | Bukti |
+|---|---|---|---|---|
+| QA-03 | Pengujian kepada 10 mahasiswa belum dilaksanakan. | Belum dapat ditentukan. | Belum ada hasil pengamatan langsung dari responden. | Rancangan antarmuka katalog dan prototipe sistem. |
+
+## 5.4 Rekapitulasi Hasil Pengujian
+
+### Tabel 5.10 Rekapitulasi Hasil Pengujian
+
+| No. | Kode QA | Atribut Kualitas | Target | Hasil Aktual | Kesimpulan |
+|---|---|---|---|---|---|
+| 1 | QA-01 | Availability | Minimal 99% selama 7 hari. | Belum diukur. | Belum dapat disimpulkan. |
+| 2 | QA-02 | Functional Correctness | Minimal 95 dari 100 data sesuai dan sinkronisasi maksimal 5 detik. | Belum diukur. | Belum dapat disimpulkan. |
+| 3 | QA-03 | Usability | Minimal 9 dari 10 mahasiswa berhasil dalam maksimal 2 menit. | Belum diukur. | Belum dapat disimpulkan. |
+
+**Catatan:** Seluruh target merupakan kriteria pengujian yang diusulkan. Pengujian langsung belum dilaksanakan sehingga hasil aktual belum dapat dinyatakan berhasil atau gagal.
+
 
 [Lembar pengukuran](format-pengukuran.csv) · [Kode pengujian](uji_model.py) · [Bukti evaluasi](../bukti-evaluasi/README.md) · [Beranda](../README.md)
