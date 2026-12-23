@@ -1,7 +1,5 @@
 # Lampiran A · Catatan keputusan arsitektur
 
-# LAMPIRAN A. ADR LENGKAP
-
 **Kelompok 04 Bagian II – Layanan Perpustakaan UMI**
 
 **Tautan Repository:** [Isi tautan repository]
