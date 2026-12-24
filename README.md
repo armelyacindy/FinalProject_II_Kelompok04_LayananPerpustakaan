@@ -18,7 +18,7 @@ Kelompok 04 merancang arsitektur layanan perpustakaan Universitas Muslim Indones
 | 1 | 13020240211 | Besse Armelya Cindy Damayanti M. | [@armelyacindy](https://github.com/armelyacindy) | BAB I, BAB II, Lampiran B |
 | 2 | 13020240265 | Wahyuningsih S. | [@wahyuningsihsupardi-max](https://github.com/wahyuningsihsupardi-max) | BAB V, BAB VI,Lampiran A, ADR, Pengujian |
 | 3 | 13020240294 | Annisa Meyti Friska Manurung | [@AnnisaMeytiFriska](https://github.com/AnnisaMeytiFriska) | BAB III, Bukti Evaluasi |
-| 4 | 13020240316 | Andi Tsabitha Hulwah | [@AndiTsabithaHulwah](https://github.com/AndiTsabithaHulwah) | BAB IV, Pustaka, Lampiran C, Diagram |
+| 4 | 13020240316 | Andi Tsabitha Hulwah | [@AndiTsabithaHulwah](https://github.com/AndiTsabithaHulwah) | BAB IV, Pustaka, Diagram |
 
 ## Peta berkas dan penanggung jawab
 
