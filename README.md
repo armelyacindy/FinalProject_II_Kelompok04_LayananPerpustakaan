@@ -39,7 +39,7 @@ Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status a
 | ADR | [adr/README.md](adr/README.md) | Wahyuningsih S. |Selesai |
 | Diagram | [diagram/README.md](diagram/README.md) |Andi Tsabitha Hulwah | Selesai |
 | Pengujian | [pengujian/README.md](pengujian/README.md) | Wahyuningsih S. | Selesai |
-| Bukti evaluasi | [bukti-evaluasi/README.md](bukti-evaluasi/README.md) | Annisa Meyti Friska Manurung |  |
+| Bukti evaluasi | [bukti-evaluasi/README.md](bukti-evaluasi/README.md) | Annisa Meyti Friska Manurung | Selesai |
 | Kontribusi | [kontribusi/README.md](kontribusi/README.md) |  |  |
 
 [Daftar isi laporan](laporan/README.md) · [Matriks tugas T01–T30](kontribusi/matriks.csv) · [Daftar periksa](CHECKLIST.md)
