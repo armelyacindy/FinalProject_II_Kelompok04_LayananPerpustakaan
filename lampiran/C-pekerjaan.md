@@ -45,7 +45,7 @@
 
 | Selesai | Tunda | Gagal | Belum diverifikasi | Total item |
 | --- | --- | --- | --- | --- |
-| 6 | 0 | 0 | 24 | 30 |
+| 29 | 1 | 0 | 0 | 30 |
 
 
 [Matriks CSV](../kontribusi/matriks.csv) · [Tim](../kontribusi/README.md) · [Beranda](../README.md)
