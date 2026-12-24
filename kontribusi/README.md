@@ -1,19 +1,30 @@
-# Tim proyek
+# Tim Proyek
 
-| Kode | Nama anggota | Akun GitHub | Tanggung jawab |
-| --- | --- | --- | --- |
-| A1 |  |  |  |
-| A2 | Wahyuningsih S. |[@wahyuningsihsupardi-max](https://github.com/wahyuningsihsupardi-max) | BAB V, BAB VI,Lampiran A, ADR, Pengujian |
-| A3 |  |  |  |
-| A4 |  |  |  |
+**Final Project Arsitektur Perangkat Lunak**  
+**Bagian II – Kelompok 04**  
+**Student Learning Platform – Layanan Perpustakaan UMI**
 
-## Riwayat kontribusi
+| Kode | Nama Anggota | Akun GitHub | Tanggung Jawab |
+|---|---|---|---|
+| A1 | Besse Armelya Cindy Damayanti M | @armelyacindy | BAB I, BAB II, Lampiran B (T01–T06) |
+| A2 | Wahyuningsih S | @wahyuningsihsupardi-max | BAB V, BAB VI, ADR, Lampiran A, evaluasi dan kontribusi (T26–T30) |
+| A3 | Annisa Meyti Friska Manurung | @AnnisaMeytiFriska | |
+| A4 | Andi Tsabitha Hulwah | @AndiTsabithaHulwah | |
 
-| Tanggal | Kode anggota | ID tugas | Perubahan | Tautan commit | Bukti |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+## Riwayat Kontribusi
+
+| Tanggal | Kode Anggota | ID Tugas | Perubahan | Tautan Commit | Bukti |
+|---|---|---|---|---|---|
+| | A1 | T01–T02 | Penyusunan pendahuluan, stakeholder dan bukti wawancara | | [BAB I](../laporan/01-pendahuluan.md), [Lampiran B](../lampiran/B-wawancara.md) |
+| | A1 | T03–T06 | Penyusunan kebutuhan fungsional, atribut kualitas, utility tree, kendala dan driver arsitektur | | [BAB II](../laporan/02-driver.md) |
+| | A2 | T26 | Penyusunan evaluasi ATAM dan keputusan arsitektur | | [BAB V](../laporan/05-evaluasi.md), [ADR](../adr/), [Lampiran A](../lampiran/A-adr.md) |
+| | A2 | T27 | Penyusunan matriks pelacakan driver | | [BAB V Subbab 5.3](../laporan/05-evaluasi.md) |
+| | A2 | T28 | Penyusunan rencana pengujian skenario kualitas | | [Pengujian](../pengujian/README.md) |
+| | A2 | T29 | Dokumentasi repository dan rekap kontribusi anggota | | [Lampiran C](../lampiran/C-pekerjaan.md) |
+| | A2 | T30 | Penyusunan kesimpulan, daftar pustaka dan finalisasi laporan | | [BAB VI](../laporan/06-penutup.md), [Daftar Pustaka](../referensi/README.md) |
+| | A3 | | | | |
+| | A4 | | | | |
+
+---
 
 [Lampiran C](../lampiran/C-pekerjaan.md) · [Matriks CSV](matriks.csv) · [Beranda](../README.md)
