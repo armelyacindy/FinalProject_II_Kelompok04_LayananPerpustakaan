@@ -35,7 +35,7 @@ Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status a
 | Pustaka | [referensi/README.md](referensi/README.md) | Andi Tsabitha Hulwah| Selesai  |
 | Lampiran A | [lampiran/A-adr.md](lampiran/A-adr.md) | Wahyuningsih S.  | Selesai |
 | Lampiran B | [lampiran/B-wawancara.md](lampiran/B-wawancara.md) | Besse Armelya Cindy Damayanti M.| Selesai |
-| Lampiran C | [lampiran/C-pekerjaan.md](lampiran/C-pekerjaan.md) | Andi Tsabitha Hulwah |  |
+| Lampiran C | [lampiran/C-pekerjaan.md](lampiran/C-pekerjaan.md) | |  |
 | ADR | [adr/README.md](adr/README.md) | Wahyuningsih S. |Selesai |
 | Diagram | [diagram/README.md](diagram/README.md) |Andi Tsabitha Hulwah | Selesai |
 | Pengujian | [pengujian/README.md](pengujian/README.md) | Wahyuningsih S. | Selesai |
