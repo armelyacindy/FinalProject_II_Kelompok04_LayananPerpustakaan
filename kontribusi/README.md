@@ -8,7 +8,7 @@
 |---|---|---|---|
 | A1 | Besse Armelya Cindy Damayanti M | @armelyacindy | BAB I, BAB II, Lampiran B (T01–T06) |
 | A2 | Wahyuningsih S | @wahyuningsihsupardi-max | BAB V, BAB VI, ADR, Lampiran A, evaluasi dan kontribusi (T26–T30) |
-| A3 | Annisa Meyti Friska Manurung | @AnnisaMeytiFriska | |
+| A3 | Annisa Meyti Friska Manurung | @AnnisaMeytiFriska | BAB III: iterasi ADD, Lampiran C, dan bukti evaluasi (T07–T09) |
 | A4 | Andi Tsabitha Hulwah | @AndiTsabithaHulwah |BAB IV: diagram, gaya dan pola arsitektur, pemetaan 4+1 views dan cloud (T10–T25) |
 
 ## Riwayat Kontribusi
