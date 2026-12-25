@@ -15,9 +15,9 @@
 | T04 | Skenario atribut kualitas | A1 | Selesai | [BAB II – Subbab 2.2](../laporan/02-driver.md) | - | - |
 | T05 | Utility Tree dan prioritas | A1 | Selesai | [BAB II – Subbab 2.2](../laporan/02-driver.md) dan [Diagram Utility Tree](../diagram/png/02-utility-tree.png) | - | - |
 | T06 | Kendala, concern dan driver arsitektur | A1 | Selesai | [BAB II – Subbab 2.3, 2.4 dan 2.5](../laporan/02-driver.md) | - | - |
-| T07 | Iterasi ADD 1 | A2 | Selesai | [BAB III – Subbab 3.2.1](laporan/03-iterasi-add.md) dan [Gambar 3.1](diagram/README.md) | - | - |
-| T08 | Iterasi ADD 2 | A2 | Selesai | [BAB III – Subbab 3.2.2](laporan/03-iterasi-add.md) dan [Gambar 3.2](diagram/README.md) | - | - |
-| T09 | Iterasi ADD 3 | A2 | Selesai | [BAB III – Subbab 3.2.3](laporan/03-iterasi-add.md) dan [Gambar 3.3](diagram/README.md) | - | - |
+| T07 | Iterasi ADD 1 | A3 | Selesai | [BAB III – Subbab 3.2.1](laporan/03-iterasi-add.md) dan [Gambar 3.1](diagram/README.md) | - | - |
+| T08 | Iterasi ADD 2 | A3 | Selesai | [BAB III – Subbab 3.2.2](laporan/03-iterasi-add.md) dan [Gambar 3.2](diagram/README.md) | - | - |
+| T09 | Iterasi ADD 3 | A3 | Selesai | [BAB III – Subbab 3.2.3](laporan/03-iterasi-add.md) dan [Gambar 3.3](diagram/README.md) | - | - |
 | T10 | Diagram konteks | A4 | Selesai | [BAB IV – Subbab 4.1.1](../laporan/04-desain.md) dan [Diagram Konteks (Gambar 4.1)](../diagram/png/07-diagram-konteks.png) | - | - |
 | T11 | Use case diagram | A4 | Selesai | [BAB IV – Subbab 4.1.4](../laporan/04-desain.md) dan [Use Case Diagram (Gambar 4.3)](../diagram/png/09-use-case.png) | - | - |
 | T12 | Class diagram | A4 | Selesai | [BAB IV – Subbab 4.1.5](../laporan/04-desain.md) dan [Class Diagram Domain (Gambar 4.4)](../diagram/png/10-class-diagram.png) | - | - |
