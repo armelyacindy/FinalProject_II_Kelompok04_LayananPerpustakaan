@@ -49,5 +49,5 @@ Status berkas dapat diisi dengan **Belum**, **Draf**, atau **Selesai**. Status a
 | Keterangan | Isi |
 | --- | --- |
 | Nama berkas | `FinalProject_C3_04_LayananPerpustakaan.pdf` |
-| Tanggal pembaruan |  |
-| Tautan PDF |  |
+| Tanggal pembaruan terakhir | 26 Desember 2026 |
+| Tautan laporan final (PDF) | [Unduh Laporan Final](laporan/FinalProject_C3_04_LayananPerpustakaan.pdf) |
